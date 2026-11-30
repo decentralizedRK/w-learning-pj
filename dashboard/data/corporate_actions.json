@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-11-27T11:14:45+00:00",
+  "timestamp": "2026-11-30T12:05:38+00:00",
   "events": [
     {
       "symbol": "PNB",
       "type": "earnings_date",
       "date": "2027-01-19",
       "detail": "Earnings Date",
-      "days_away": 53
+      "days_away": 50
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "type": "earnings_date",
+      "date": "2027-01-28",
+      "detail": "Earnings Date",
+      "days_away": 59
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "type": "earnings_date",
+      "date": "2027-01-29",
+      "detail": "Earnings Date",
+      "days_away": 60
     }
   ],
   "by_symbol": {
