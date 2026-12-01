@@ -1,99 +1,99 @@
 {
-  "timestamp": "2026-11-30T12:05:34+00:00",
+  "timestamp": "2026-12-01T19:46:07+00:00",
   "ticker_news": {
-    "CHOLAFIN": [
-      {
-        "title": "Cholamandalam In & Fin Co Share Price - Live NSE: CHOLAFIN Stock Price & Chart - Upstox",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hdU1Kd2JqMS1GWkpIUURjdDd0QmUwcDhob3Y2UmZtWWdaMGlVQThkVEFFalJvQnEwU1lJdkQ0bGVxRFRsbF9vZmdITEYyZE5vS0hUdHgyWmtiRlhLMEhUTlg0cVQzMXpEclBJdEdfcw?oc=5",
-        "age_h": 76.1
-      }
-    ],
     "KALYANKJIL": [
       {
         "title": "Kalyan Jewellers Share Price - Live NSE: KALYANKJIL Stock Price & Chart - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQa2xZSTJZNVZFNDk5SXA0SkFHZE5YSEYtRmpseFJLZHpxQnBydHdLVTNZanZLU3drTUI1QXpyV0pGelhRVlJFdHdMLUhwdDAtZmt1bk83UXcxWEF4ZkttbHUtZGRlLXNucDdPQ3Fka2g?oc=5",
-        "age_h": 76.1
+        "age_h": 107.8
       }
     ],
     "M&M": [
       {
-        "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets - TechCrunch",
+        "title": "India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions - TechCrunch",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWi1uc2I3eTdOOTJ5MzNGNU80QmRaX0tiRXhSb2U4ekgtR09iWk5Yb2FVcFMzdDFRVHRRQ0d1QmZxQ0lSeFMySVN2b1M2b29PY1lPUkRJc3dOV0tRSWpSQm95OEw2Nmh1eUR4WTctZnN2cXF4bGpQN3hLZjV2Z0FFMlB2aDB0OGw3UV9ySmhPNUM2QTdpRThnakN6SkZSR1lYQnI0?oc=5",
-        "age_h": 12.1
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNldoQWR3ZUc1X185amtkYlBLYkJ1c2tFTFRJd1cwMGxGUjVCVEVDN2ttenZXdnFkeEphOEdGZEZqRmZXWjljYjFZNGsxcmxScVpYUFlQVkZ4R2dRWEc1R2x3ZXNGZzJYMkVrOXBuOVVXVXk4ZG1kaHQ0OG1hWXdieWI2VGRKSE11RGFLSnp0V1Mwa0NhU1RrYVZjR2RpZ1R3VjRQOWlHMA?oc=5",
+        "age_h": 11.3
       },
       {
-        "title": "Box Office Global: 'Hunger Games: Sunrise on Reaping' Hits $420M, 'Hexed' Tanks - Deadline",
+        "title": "Olivia Colman Wants to Play M in Robert Pattinson\u2019s Bond Movie: \u2018I\u2019ve Been Begging\u2019 for the \u2018Last 20 Years\u2019 - Variety",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1YxSGZNcDh3cFJ0b2JwN0Z0TnhOLVY1N3JGSUw0MnFmUU9oUm4tY1FTekhrRDBjYmVmVWRGOXAtSUtVcnFYQUh0X2dId2l4Z1hGODFVcXA4Ry1XQkJKWmZNQ1c3eE9JSDg1QzZ5T3VEMmFyUElXUlZ3Z1gxOW5xemlDWHlENi1Wd1BPS21PZ2MwVDBzOUE?oc=5",
-        "age_h": 17.6
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdTdCOFYxNEJIbFRPYkdqQ0VfVGk3alRfaGVlbEU2S3JqSWhIdG05WDZqajc3VkMwNVpjQ29VRG81MzlPRmNUU3ZJZ1BqN3lXd1RSa0VQMEtnWTBpYUZpak5JOW5lektRTzY2ZDRhLThncE1zcjQ5YUZRVVAtOGdvVXNnNkdvWlJXTExWeUozdzJuV3NESldvR1EtenVXdVFaUERiMHNJeHY4Uko4?oc=5",
+        "age_h": 3.4
       },
       {
-        "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs - MarkTechPost",
+        "title": "JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations. - investingLive",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0RYVURvVGVkcktqZkdrT0hxYUl3TUJhVUtBUE1VZmJpQVpBaVFLMXlncXVCeU5Zd25CT1VMLXZxMHNLRnlQUE9NUWhLVHBQYUdVUXhncG5VVzY0Ymtpa3pOYkp1ZWRzdzdyc1dkV05zX3c3MkQ4N05DVzFEM3NtREEwbWVUQVF6a09R0gGLAUFVX3lxTFBLRFhVRG9UZWRyS2pmR2tPSHFhSXdNQmFVS0FQTVVmYmlBWkFpUUsxeWdxdUJ5Tll3bkJPVUwtdnEwc0tGeVBQT01RaEtUcFBhR1VReGdwblVXNjRia2lrek5iSnVlZHN3N3JzV2RXTnNfdzcyRDg3TkNXMUQzc21EQTBtZVRBUXprT1E?oc=5",
-        "age_h": 30.7
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGcxYVI5VHJiUW9pT0U5bTl3clFrOHpPWE84V0hxUGdDaVBtTzJsOXBkbEl0aHN5M3Z1UkNIN0ItN1NITlhtMXRSQ3Q2MEh0MDNWVzdFU1B5dFZhSkpCd05hNzJhZG14UmREY0U0SWlzbV9jeVRQS2JxMFp6MkxWckFseWgtX3ZlUS1BVExPbmtlci1aeVhlOThHcmtuamVGZ3lN?oc=5",
+        "age_h": 4.8
+      }
+    ],
+    "PNB": [
+      {
+        "title": "PNB Share Price - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WQkJNWC1Zd2FyaTR2VlF3bDg1bzAybHBMRGJmVkE0ekJhNjNtd2JNN0ZtalBieThrSGtKTEFZRHpONFd0RGNiQzNQN3pkVkFyUm8tYnhHU04yLVcyeEMzeVNWU1AyMUdJc1Fz?oc=5",
+        "age_h": 18.1
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
-      "summary": "In November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments. Over $16 billion entered Indian equities as investors rotated from AI-driven markets amid",
-      "age_h": 1.5
+      "title": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
+      "summary": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks\u2014Signature Global, Castrol India, GE Shipping and Piramal Pharma\u2014citing improving technic",
+      "age_h": 4.0
     },
     {
       "source": "Economic Times",
-      "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
-      "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature a",
-      "age_h": 2.4
+      "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+      "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
+      "summary": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in raising up to 300 bill",
+      "age_h": 4.6
     },
     {
       "source": "Economic Times",
-      "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
-      "summary": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo surged fivefold to Rs 5",
-      "age_h": 3.3
+      "title": "S&amp;P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
+      "summary": "In a surprising turn, US stocks showcased their resilience as AI stocks regained confidence following last month's major selloff. The Dow Jones, S&amp;P 500, and Nasdaq Composite celebrated gains, mar",
+      "age_h": 4.6
     },
     {
       "source": "Economic Times",
-      "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
-      "summary": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, res",
-      "age_h": 3.5
+      "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
+      "summary": "The Securities and Exchange Board of India has introduced new technology governance regulations for subsidiaries of market infrastructure institutions, effective April 1, 2027. This initiative is desi",
+      "age_h": 5.9
     },
     {
       "source": "Livemint",
-      "title": "Bosch stock split, bonus issue 2026: Stock hits all-time high today | Here's record date, returns and other key details",
-      "link": "https://www.livemint.com/market/stock-market-news/bosch-stock-split-bonus-issue-2026-stock-hits-all-time-high-today-heres-record-date-returns-and-other-key-details-11796036416033.html",
-      "summary": "Bosch stock split, bonus issue 2026: Bosch share price opened at  \u20b949,955 apiece on NSE today, as compared to previous close of  \u20b949,170 on Friday last week.",
+      "title": "Gold declines as firm dollar weighs; US jobs data in focus",
+      "link": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
+      "summary": "GLOBAL-PRECIOUS:Gold declines as firm dollar weighs; US jobs data in focus",
       "age_h": 0.1
     },
     {
       "source": "Livemint",
-      "title": "Buy or sell? Godfrey Phillips India shares rise 7% as Lalit Modi declares thaw in dispute with mother Bina Modi",
-      "link": "https://www.livemint.com/market/stock-market-news/buy-or-sell-godfrey-phillips-india-shares-rise-7-as-lalit-modi-declares-thaw-in-dispute-with-mother-bina-modi-11796033278333.html",
-      "summary": "Godfrey Phillips India shares skyrocketed on Monday after the announcement of reconsiliation in the family dispute by Lalit K Modi",
-      "age_h": 1.2
+      "title": "Apollo\u2019s Grewal Cautions Credit Investors on AI Concentration",
+      "link": "https://www.livemint.com/market/apollos-grewal-cautions-credit-investors-on-ai-concentration-11796152811210.html",
+      "summary": "Balancing AI exposure across portfolios and strategies is going to be paramount for credit investors as artificial intelligence-related spending continues to climb, according to Apollo Global Manageme",
+      "age_h": 0.4
     },
     {
       "source": "Livemint",
-      "title": "Defence stock to buy: Up 199% in 2026! Multibagger stock retraces after inching close to 52-week high; do you own?",
-      "link": "https://www.livemint.com/market/stock-market-news/defence-stock-to-buy-up-200-in-6-months-multibagger-stock-raymond-retraces-after-inching-close-to-52-week-high-11796032114673.html",
-      "summary": "Defence stock to buy: The defence stock opened at  \u20b91,286 apiece today, as compared to previous close of  \u20b91,278 on Friday last week.",
-      "age_h": 1.4
+      "title": "Canadian dollar steadies against US counterpart as oil prices jump",
+      "link": "https://www.livemint.com/market/canadian-dollar-steadies-against-us-counterpart-as-oil-prices-jump-11796152698668.html",
+      "summary": "CANADA-FOREX/:CANADA FX DEBT-Canadian dollar steadies against US counterpart as oil prices jump",
+      "age_h": 0.5
     },
     {
       "source": "Livemint",
-      "title": "Small-cap IT stock under 100 jumps 17% after receipt of multi-million-dollar deal from Fortune 500 company; do you own?",
-      "link": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-100-jumps-17-after-receipt-of-multi-million-dollar-deal-from-fortune-500-company-do-you-own-11796028179142.html",
-      "summary": "Small-cap stock under  \u20b9100 today announced that it has secured a multi-year, multi-million-dollar contract to modernise enterprise service delivery for a Fortune 500 global healthcare company",
-      "age_h": 2.6
+      "title": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns",
+      "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+      "summary": "Nvidia stock opened at $157.04 on NASDAQ today, as compared to previous close of $152.55 on Monday and touched an intraday high of $159.98 on December 1.",
+      "age_h": 4.0
     }
   ]
 }
