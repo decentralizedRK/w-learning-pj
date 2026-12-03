@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-01T19:46:11+00:00",
+  "timestamp": "2026-12-03T00:54:59+00:00",
   "events": [
     {
       "symbol": "PNB",
       "type": "earnings_date",
       "date": "2027-01-19",
       "detail": "Earnings Date",
-      "days_away": 49
+      "days_away": 47
     },
     {
       "symbol": "PHOENIXLTD",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 58
+      "days_away": 56
     },
     {
       "symbol": "CHOLAFIN",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 59
+      "days_away": 57
     }
   ],
   "by_symbol": {
@@ -105,12 +105,7 @@
       }
     },
     "MAHABANK": {
-      "dividends": [
-        {
-          "date": "2026-06-05",
-          "amount": 1.2
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {
         "Earnings Date": [],
