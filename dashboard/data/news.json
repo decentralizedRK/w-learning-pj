@@ -1,24 +1,26 @@
 {
-  "timestamp": "2026-12-03T00:54:51+00:00",
+  "timestamp": "2026-12-04T03:28:36+00:00",
   "ticker_news": {
+    "KALYANKJIL": [
+      {
+        "title": "Kalyan Jewellers Share Price - Live NSE: KALYANKJIL Stock Price & Chart - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQa2xZSTJZNVZFNDk5SXA0SkFHZE5YSEYtRmpseFJLZHpxQnBydHdLVTNZanZLU3drTUI1QXpyV0pGelhRVlJFdHdMLUhwdDAtZmt1bk83UXcxWEF4ZkttbHUtZGRlLXNucDdPQ3Fka2g?oc=5",
+        "age_h": 23.3
+      }
+    ],
     "M&M": [
       {
-        "title": "PM Modi Didn't Mention 'Delimitation' Once In Rajya Sabha, M Kharge Says 'Old Speech, Real Issue Missing' - NDTV",
+        "title": "T. Rowe Price raises $880M for late-stage startups - TechCrunch",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQmdIblRzSTNjc1REcE0ybE1weUN3ZjFTQUR6MzhZNDBEd3JDQjVyVXNUNlJ2NVpYWjQtNGlFWFpGVk9zSzlIcjlveUktZlJjdnVaUTh6dVZqOEhza29PclpFVlBsdTllTW4wT2RvVFJzTXRHejkwdkxFNXR2Y0FKbFRQTFV4M1pWR0pKeUNGVmk5UUlXNzFJVzc5eWgyYURGNWNTR01zWlNtTDBGd0xBbXBCU1pqbjA0blUxWkkwWlhzSlBlYnJFc0JURmk1NURWYkRGay1ic3hDeE3SAeMBQVVfeXFMTTM2blZwQTYxYnh2QU1ZejVWaTZ5R3ZETDU3XzFOTGxpY3NZdWRmU1J6c0tEZ0I0dnJuZTZSeVBaWUR2TFVUSUpKNnAxOUJUXzVxN05CTnNwbjBhZll2SldkeHU3bHdDLXJvMzRrMVlxNDUybTUyR3VTcXgwT3FNUjl1d2pPT19LblFxd0JiZGpILWZaVUZ2SVFyTkgtSVdhNWpwc0c2c1QtSXVfQjNPWGJQX1BMX1UxMzZCazZrU0VoMU5OS3ZYSjE3ZXZER3BjSk1EMzBEM1RBWTNPWWVMdGJ6elk?oc=5",
-        "age_h": 7.1
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFVvQ1Q3UlVvcTNsLU9wLUNveFVnSkF2RVRob0pqcjhVeHpiZ1RuOF9zYXlVeVk5N28yLXNUeUIxRE5fbWYteW9pMU80TXFpLWFmSTZQYlZXMDBBc3JnVkFyUV9OeGhYclVzVDQ3d2FaekRQZTM5NURmN1Ria0dUMVlIVjNmU1U4OVRz?oc=5",
+        "age_h": 2.8
       },
       {
-        "title": "Institute unsure AI-assisted mathematician can claim $1m prize - BBC",
+        "title": "Aikido Raises $370M Series C at a $4B Valuation - Aikido Security",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92TWFMNlp4RzM3X1hoMzBXZENoeElJcFYzVmxTUzJLZ1luaF9xanNkYWlVcW5YcFRzU3R2SmFEZTNEdUFzZlBoNUpFaGxvcjBXZlZtRXBGU3NGaXM?oc=5",
-        "age_h": 17.7
-      },
-      {
-        "title": "\u2018Ramayana: Rise Of A Legend\u2019 Soars Past $200M At Global Box Office, India\u2019s Fourth-Highest Ever - Deadline",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWG00QkR4enUwdXkyTGxidTEzMlNhUVdmVmtpR0tLTE40MGh5bTRuYlVSVnZPVFhUV2pUSUNHYldpeEc5cU9mOGlEMTRCT09pOXhJdXRpQXBrZFpEc1NNbHlkVDUzMEU0OUJkU3pRX0FVSkxULXJiOGRLVEp2NDE2WHhBTGpvR1hpY25wZg?oc=5",
-        "age_h": 4.2
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40ZkFSUXJvMnppOHhTUUxMNVJwWENTU1pCTXNvZ2lJdk9TZU1hQWYwRnpXMjBfSUdzcHNEOURNY3VsNHAxclZvT0MzNDhhVmlaT1BqVk5NZw?oc=5",
+        "age_h": 13.4
       }
     ],
     "PNB": [
@@ -26,66 +28,66 @@
         "title": "PNB Share Price - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WQkJNWC1Zd2FyaTR2VlF3bDg1bzAybHBMRGJmVkE0ekJhNjNtd2JNN0ZtalBieThrSGtKTEFZRHpONFd0RGNiQzNQN3pkVkFyUm8tYnhHU04yLVcyeEMzeVNWU1AyMUdJc1Fz?oc=5",
-        "age_h": 30.1
+        "age_h": 52.9
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "Global Market Today: Asian stocks post modest gains, oil advances",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
-      "summary": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&amp;P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures decline",
+      "title": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
+      "summary": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December ",
+      "age_h": 0.8
+    },
+    {
+      "source": "Economic Times",
+      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms",
+      "summary": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro and sterling is push",
+      "age_h": 1.2
+    },
+    {
+      "source": "Economic Times",
+      "title": "Gold little changed ahead of US payrolls data",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
+      "summary": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the forthcoming US nonfarm",
+      "age_h": 1.4
+    },
+    {
+      "source": "Economic Times",
+      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
+      "summary": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refine",
+      "age_h": 1.4
+    },
+    {
+      "source": "Livemint",
+      "title": "RBI MPC meeting: 25 bps or 50 bps \u2014 Market mixed over rate hike bets; expects these segments and stocks to act positive",
+      "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
+      "summary": "RBI MPC meeting: Market is expecting a rate hike announcement during Governor Sanjay Malhotra's speech on Friday",
       "age_h": 0.1
     },
     {
-      "source": "Economic Times",
-      "title": "Why Warren Buffett largely stayed away from India's booming economy",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
-      "summary": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually i",
-      "age_h": 0.4
-    },
-    {
-      "source": "Economic Times",
-      "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
-      "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after ",
-      "age_h": 8.8
-    },
-    {
-      "source": "Economic Times",
-      "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
-      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India\u2019s anti-money laundering laws. The company reportedl",
-      "age_h": 8.9
+      "source": "Livemint",
+      "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
+      "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
+      "summary": "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session. Business highlights included IEX\u2019s high",
+      "age_h": 0.2
     },
     {
       "source": "Livemint",
-      "title": "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
-      "link": "https://www.livemint.com/market/ipo/soframycin-maker-encube-ethicals-hits-the-market-is-its-us-generics-boom-worth-the-price-11796204421423.html",
-      "summary": "Strong margins and US scale power the  \u20b92,830-crore IPO, but rising US reliance, negative operating cash flow, and a steep valuation test the pitch.",
-      "age_h": 0.4
+      "title": "Indian shares set to open higher ahead of the expected RBI rate hike",
+      "link": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html",
+      "summary": "The Reserve Bank of India's policy decision, due at 10 am, will be significant for markets and the economy as rising inflation has prompted some analysts to call for an outsized 50-basis-point rate hi",
+      "age_h": 0.6
     },
     {
       "source": "Livemint",
-      "title": "Indian stocks look expensive as Buffett indicator rises to 134%, but global markets are pricier",
-      "link": "https://www.livemint.com/market/stock-market-news/warren-buffett-indicator-india-stock-market-11796213949558.html",
-      "summary": "India\u2019s Buffett indicator sits far above its long-term median. Experts advise selectivity, arguing that structural shifts and corporate earnings hold the key.",
-      "age_h": 0.4
-    },
-    {
-      "source": "Livemint",
-      "title": "Stock recommendations for 3 December from MarketSmith India",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-3-december-from-marketsmith-india-11796230150722.html",
-      "summary": "MarketSmith India reveals its top stock recommendations for today, 3 December. Get expert insights into the best-performing stocks to guide your investment decisions.",
-      "age_h": 0.4
-    },
-    {
-      "source": "Livemint",
-      "title": "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
-      "link": "https://www.livemint.com/market/drug-rehab-chain-eyes-muni-market-for-616-million-deal-11796256232293.html",
-      "summary": "The board of the California Infrastructure and Economic Development Bank voted Wednesday to issue up to roughly $616 million in municipal bonds for a nonprofit organization to buy a chain of substance",
-      "age_h": 0.9
+      "title": "Indian firms see FY27 earnings upgrades\u2014only the third in two decades: Jefferies\u2019 Abhinav Sinha",
+      "link": "https://www.livemint.com/market/mark-to-market/indian-firms-see-fy27-earnings-upgrades-only-the-third-in-two-decades-11796290065629.html",
+      "summary": "Jefferies analyst Abhinav Sinha Sinha also said India\u2019s real GDP growth for FY27 is estimated at 7.25-7.75%, nominal GDP growth at 12.0-12.5%, and that consumption data may stay reasonably strong in t",
+      "age_h": 1.0
     }
   ]
 }
