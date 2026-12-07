@@ -1,93 +1,129 @@
 {
-  "timestamp": "2026-12-04T03:28:36+00:00",
+  "timestamp": "2026-12-07T11:56:39+00:00",
   "ticker_news": {
-    "KALYANKJIL": [
+    "ATHERENERG": [
       {
-        "title": "Kalyan Jewellers Share Price - Live NSE: KALYANKJIL Stock Price & Chart - Upstox",
+        "title": "Ather Energy Share Price Today: Rs 1,979.70 and 2.03% Gain - Univest",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQa2xZSTJZNVZFNDk5SXA0SkFHZE5YSEYtRmpseFJLZHpxQnBydHdLVTNZanZLU3drTUI1QXpyV0pGelhRVlJFdHdMLUhwdDAtZmt1bk83UXcxWEF4ZkttbHUtZGRlLXNucDdPQ3Fka2g?oc=5",
-        "age_h": 23.3
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXNPV281ZnNwaXYtVTZSNFdEcFlGVFU5YkRvT2JqQVJCRkU3QjZ1UXRLdm5YWGFEOG8yM3VaU196dlQ3MEctM1dWelVXaGtxNFkwNS1YdERRaXFkSERoTVJ1Z2lfb2ZRZXBIcWFlWjlQbVMyWTVkejRXREZOVHp5aUtJZw?oc=5",
+        "age_h": 99.9
+      }
+    ],
+    "GODREJPROP": [
+      {
+        "title": "Godrej Properties Limited Stock Price Today | GODREJPROP/INR Live Chart & News - Traders Union",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByRDNmdkRQUjV1UGt3a293c1k4Tm4xVW81TXNBeURUcGEtbG9nR2lUQmRPZVMtSi1qRWhIM1MtSjZhMEx6bEZJcDJlTVI5eVlVUS1YWlV0bUFxZ2pBWW5fVGRiaWh6S2hT?oc=5",
+        "age_h": 99.9
       }
     ],
     "M&M": [
       {
-        "title": "T. Rowe Price raises $880M for late-stage startups - TechCrunch",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation - TechCrunch",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFVvQ1Q3UlVvcTNsLU9wLUNveFVnSkF2RVRob0pqcjhVeHpiZ1RuOF9zYXlVeVk5N28yLXNUeUIxRE5fbWYteW9pMU80TXFpLWFmSTZQYlZXMDBBc3JnVkFyUV9OeGhYclVzVDQ3d2FaekRQZTM5NURmN1Ria0dUMVlIVjNmU1U4OVRz?oc=5",
-        "age_h": 2.8
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbFNkZV9nR3ktRUV3UVpHanNLeGN2NXdWVzRVdzVEVGdFZlVNa1Nuck5GR0RGa181MExHS19iM093bjVic1VaS1RyQnVCaVBDRUc2b25HVXpkbUowZ1NxSEdaNnVxdm1FYTVIbmwtM0lJZUt6Q1ZrVnAycS1PcXg5WnJOTS1ma3Y4M0FYc2ttTWNJWG9FdFRleEJDUkhHZ1FLYXdmaUl1Q0dhU245Y0NVQWNYQWNYUXBOUTBhS3NNMDF5RHY2c25EWnVn?oc=5",
+        "age_h": 14.2
       },
       {
-        "title": "Aikido Raises $370M Series C at a $4B Valuation - Aikido Security",
+        "title": "Officials plan to tap $300M TikTok settlement to pay for Trump\u2019s arch - The Washington Post",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40ZkFSUXJvMnppOHhTUUxMNVJwWENTU1pCTXNvZ2lJdk9TZU1hQWYwRnpXMjBfSUdzcHNEOURNY3VsNHAxclZvT0MzNDhhVmlaT1BqVk5NZw?oc=5",
-        "age_h": 13.4
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjdnSHY3Qjl2dC1MdEo1RUhjSjJDSzN1eEd1TkQ1NGZVUE5QcjBlN1VFV0tuNkYzdlg0Q2xtM1lkS3pSRmdKOFRFcjY4LURMd2dkZnlWX0M0RjlDVWNjNXJmd0pGLUt6NnMxeUE1QlNMYTBPdlZOeFlVUkpNRFRHdlUwTjRwV0Y1MWZtQUpzSGlmQjdXeDFDUmNxZFd2Y0hQZDRHMDNwcw?oc=5",
+        "age_h": 19.6
+      },
+      {
+        "title": "Box Office: 'Hunger Games' $21M Leads, 'Violent Night 2' Quiet $7M+ - Deadline",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmVpT0tCM0w4TVhPYTJmc1dXUXhVaUlDT0wxSjhKcTBsRXpjT21wclBEakFtcU5lZzVfMkw3VzNUM1NFdHRJU1RCOV9LQTNSQUpJUG9JcWNuOXRaTXZGS3hyb29IQzc0c3EyMFd4c2dfcnpMeC14RDgwUDZvbVhvRm42UmNfMzA?oc=5",
+        "age_h": 17.2
+      }
+    ],
+    "MAHABANK": [
+      {
+        "title": "MAHABANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0ZKNmdnckF6QU9sd1NhUnVaUVQzOG0yamtoTG1qZDVZT3FlOFZuQTBNTmZSRWJ4OWF3aXFqalNqbENYZlNYRTF0OFpFeXNwQl9ONFRFZVBLTEwzX3N2dGVMRFdyM2ZTUTNLZWRmT3lqVlJpLTRJdXJ1SHkxVmVmRU5QS0Q3WkVZVmEzX0dSaTRWTmZGeFJZVA?oc=5",
+        "age_h": 92.4
+      }
+    ],
+    "PHOENIXLTD": [
+      {
+        "title": "The Phoenix Mills Limited Stock Price Today | PHOENIXLTD/INR Live Chart & News - Traders Union",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yMGdTZEo3S3VNQnhtUHduRVJWclRQRGtmR3JBU0ZnTWJwZFE2TnphOWRTZlcwa2hHV1BJNURMRE1zZGxCa2lkT1dqQWlBblNaOGVaX1BwakxrYUo4MXE5ZVA1TzhHT2JJ?oc=5",
+        "age_h": 99.9
       }
     ],
     "PNB": [
       {
-        "title": "PNB Share Price - Upstox",
+        "title": "PNB Housing Share Price Today, PNB Housing Stock Price Live NSE/BSE Updates - The Economic Times",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WQkJNWC1Zd2FyaTR2VlF3bDg1bzAybHBMRGJmVkE0ekJhNjNtd2JNN0ZtalBieThrSGtKTEFZRHpONFd0RGNiQzNQN3pkVkFyUm8tYnhHU04yLVcyeEMzeVNWU1AyMUdJc1Fz?oc=5",
-        "age_h": 52.9
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnhPMGlSc3M4YmZ5SUFCaVhVQVFGaF9GM1VsQnBxWlJqUnljYkxJX3JSWHRqSE9sTEtoZTIxZ0ZHaG1Ga0VqYmhpU19nSzJRdUF3S1d5dm1ySTJUNHFqd3FmTkp6dDRKQVZUWnYtUXZaNWpkODRxYmh1ZUd5c3hXeFZRU0Z6S1o4TXYxR1dLWQ?oc=5",
+        "age_h": 87.1
+      },
+      {
+        "title": "PNB Housing Finance Share Price - Live NSE: PNBHOUSING Stock Price & Chart - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGdG1hczBZSEpzMzJfLXMzcUVqMkZMZ0tkN2FtREZ4bXJWXzJnNmJ4WlF5U3QzNUJyU3dvMjI3ek53Mjg1S2Z0UEpfUTVEa3d3Z24yRGlLQ2dZRTVyQU1hSmtma2tEM1VUMXc?oc=5",
+        "age_h": 75.9
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
-      "summary": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December ",
-      "age_h": 0.8
+      "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
+      "summary": "The rupee gained 31 paise, reaching 92.72 against the dollar, driven by substantial foreign portfolio investments in local equities during December. The Sensex surged over 681 points, with NSE Nifty a",
+      "age_h": 1.0
     },
     {
       "source": "Economic Times",
-      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms",
-      "summary": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro and sterling is push",
-      "age_h": 1.2
+      "title": "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
+      "summary": "\u200bONGC, Coal India and eight other fundamentally strong companies feature among the top dividend-yield stocks, based on prices as of December 4, 2026.",
+      "age_h": 3.4
     },
     {
       "source": "Economic Times",
-      "title": "Gold little changed ahead of US payrolls data",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
-      "summary": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the forthcoming US nonfarm",
-      "age_h": 1.4
+      "title": "India bonds steady as traders await Fed decision",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+      "summary": "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing U",
+      "age_h": 4.5
     },
     {
       "source": "Economic Times",
-      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
-      "summary": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refine",
-      "age_h": 1.4
+      "title": "23-hour US stock trading begins: Opportunities and risks for global investors",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
+      "summary": "U.S. exchanges have introduced 23-hour weekday stock trading to give global investors greater access, but thinner overnight liquidity could mean wider spreads and more volatility. The shift also comes",
+      "age_h": 4.9
     },
     {
       "source": "Livemint",
-      "title": "RBI MPC meeting: 25 bps or 50 bps \u2014 Market mixed over rate hike bets; expects these segments and stocks to act positive",
-      "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
-      "summary": "RBI MPC meeting: Market is expecting a rate hike announcement during Governor Sanjay Malhotra's speech on Friday",
+      "title": "GIC, Khazanah, LIC among investors looking at Oyo's  \u20b91,000 crore anchor book",
+      "link": "https://www.livemint.com/market/ipo/gic-khazanah-lic-investors-oyo-1-000-crore-anchor-book-11796640754624.html",
+      "summary": "The anchor book typically accounts for about 30% of the total net issue, meaning Oravel's anchor book could be worth about  \u20b91,000 crore.",
       "age_h": 0.1
     },
     {
       "source": "Livemint",
-      "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
-      "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
-      "summary": "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session. Business highlights included IEX\u2019s high",
-      "age_h": 0.2
+      "title": "CAS impact: Sensex, Nifty jump over 0.8% on 1st day of revised closing auction rules: Can markets turn positive in 2026?",
+      "link": "https://www.livemint.com/market/stock-market-news/cas-impact-sensex-nifty-jump-over-0-8-on-1st-day-of-revised-closing-auction-rules-can-markets-turn-positive-in-2026-11796640127319.html",
+      "summary": "Indian stocks rose in the first session under SEBI\u2019s revised closing-auction rules, with the Sensex gaining 0.81% and the Nifty 50 rising 0.87%. The new framework changes auction timing, reference-pri",
+      "age_h": 0.4
     },
     {
       "source": "Livemint",
-      "title": "Indian shares set to open higher ahead of the expected RBI rate hike",
-      "link": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html",
-      "summary": "The Reserve Bank of India's policy decision, due at 10 am, will be significant for markets and the economy as rising inflation has prompted some analysts to call for an outsized 50-basis-point rate hi",
-      "age_h": 0.6
+      "title": "Bitcoin's worst may be over? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
+      "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-nearing-bottom-binance-co-ceo-richard-teng-dismisses-quantum-fears-says-market-sell-off-may-be-ending-11796640186976.html",
+      "summary": "Binance co-CEO Richard Teng believes bitcoin is nearing its bottom, dismissing quantum computing fears as unfounded rumours.",
+      "age_h": 0.5
     },
     {
       "source": "Livemint",
-      "title": "Indian firms see FY27 earnings upgrades\u2014only the third in two decades: Jefferies\u2019 Abhinav Sinha",
-      "link": "https://www.livemint.com/market/mark-to-market/indian-firms-see-fy27-earnings-upgrades-only-the-third-in-two-decades-11796290065629.html",
-      "summary": "Jefferies analyst Abhinav Sinha Sinha also said India\u2019s real GDP growth for FY27 is estimated at 7.25-7.75%, nominal GDP growth at 12.0-12.5%, and that consumption data may stay reasonably strong in t",
-      "age_h": 1.0
+      "title": "Defence stock to buy: Multibagger stock hits 52-week high today | Elara Capital sees further 36% upside",
+      "link": "https://www.livemint.com/market/stock-market-news/defence-stock-to-buy-multibagger-share-beml-hits-52-week-high-today-elara-capital-sees-further-36-upside-11796639542189.html",
+      "summary": "Defence stock to buy: BEML shares opened at  \u20b92,368 apiece on NSE today, as compared to previous close of  \u20b92,355.60 on Friday last week and touched an intraday high of  \u20b92,449 on December 7.",
+      "age_h": 0.7
     }
   ]
 }
