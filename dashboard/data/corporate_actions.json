@@ -1,47 +1,47 @@
 {
-  "timestamp": "2026-12-08T13:35:06+00:00",
+  "timestamp": "2026-12-09T15:18:24+00:00",
   "events": [
     {
       "symbol": "PNB",
       "type": "earnings_date",
       "date": "2027-01-19",
       "detail": "Earnings Date",
-      "days_away": 42
+      "days_away": 41
     },
     {
       "symbol": "PHOENIXLTD",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 51
+      "days_away": 50
     },
     {
       "symbol": "CHOLAFIN",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 52
+      "days_away": 51
     },
     {
       "symbol": "GODREJPROP",
       "type": "earnings_date",
       "date": "2027-02-04",
       "detail": "Earnings Date",
-      "days_away": 58
+      "days_away": 57
     },
     {
       "symbol": "UNOMINDA",
       "type": "earnings_date",
       "date": "2027-02-04",
       "detail": "Earnings Date",
-      "days_away": 58
+      "days_away": 57
     },
     {
       "symbol": "DIVISLAB",
       "type": "earnings_date",
       "date": "2027-02-06",
       "detail": "Earnings Date",
-      "days_away": 60
+      "days_away": 59
     }
   ],
   "by_symbol": {
@@ -149,12 +149,7 @@
       }
     },
     "PNB": {
-      "dividends": [
-        {
-          "date": "2026-06-12",
-          "amount": 3.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {
         "Earnings Date": [

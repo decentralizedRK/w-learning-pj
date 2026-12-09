@@ -1,12 +1,20 @@
 {
-  "timestamp": "2026-12-08T13:35:02+00:00",
+  "timestamp": "2026-12-09T15:18:19+00:00",
   "ticker_news": {
+    "CHOLAFIN": [
+      {
+        "title": "Cholamandalam Finance (NSE:CHOLAFIN) NCD Allotment Dec 2026 - Kalkine India",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbWtLNnJqcEdQaUJmNHFWWDBnN2Y3MWZ4N05yZmpoeVVQaHBreHJfR2NtQmQyRkp3dXlJU0p6QzJnU2VJS1l3NXZDQ1hSMXA4Z05JZ04xQ0dQUTB5cWVxeTZSdTZVT2s5V3R4eFFnMHZLLURNbjFmOWhjSEtBOXliMXB6aWhqb0NmQl95UjNJcnV5MktuZGtvRmNJLVRXYXdfSExkYTBreHN0QXRQOHlGZjJ6cWpzSTZONWhOM3lfMUg4TzBVcG9xY21qcDZWb2FPejNCRC1DaGd0ekRXVHc?oc=5",
+        "age_h": 1.6
+      }
+    ],
     "GODREJPROP": [
       {
         "title": "Godrej Properties (NSE:GODREJPROP) Sends Notices After NCLT Order on Amalgamation Scheme - Kalkine India",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPYjNTNGllZDVHemduLVc4NmZOVXg0OThxWW56NmN2eFlEeFVaS1lmZkctalprbm1LOEtmTzNNOU1ZY2xzY05wNFRCQ0V6Z21SNGI1V0FkUnJZMm5sZG5udkxlbkZPdzVZUDNpZ0ZKUko0bFdhUjB5elNYbG4yNXVqQktacW1RclBTeVcwWEVuMjBVY0xkblJ0bXEyR3ozNnIxbE9PX2FHWVZHUHgtT2xSQjhHczJMdUg2ZVRHN0ZYZV9Eb3puaEZodmdUMkJXSFBOT2RhOUJzQ1k5amdNVlQ3Wk5OS1BMd3dmcFF6RVpuSW1sRV9OSW5CQXdrbHl1bUtpbDJ4eHh5M2czWkd3ai1PR1dCMXhZajM1NS1z?oc=5",
-        "age_h": 27.9
+        "age_h": 53.7
       }
     ],
     "KALYANKJIL": [
@@ -14,108 +22,92 @@
         "title": "Kalyan Jewellers Share Price - Live NSE: KALYANKJIL Stock Price & Chart - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQa2xZSTJZNVZFNDk5SXA0SkFHZE5YSEYtRmpseFJLZHpxQnBydHdLVTNZanZLU3drTUI1QXpyV0pGelhRVlJFdHdMLUhwdDAtZmt1bk83UXcxWEF4ZkttbHUtZGRlLXNucDdPQ3Fka2g?oc=5",
-        "age_h": 11.8
+        "age_h": 31.1
       },
       {
         "title": "Kalyan Jewellers India Ltd. (KALYANKJIL) Share Price Rises 2.16% Today; Market Cap at Rs 69,920.67 Cr - Univest",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGlGZzJPOWZhdklKNDRiVHoxY0l2N0s3ZjM1WU1Bc0o5V2RIaTYyWFFXMlI2MDdSelhTZ1N2WnN2Sk9aVmRDWnZveWx0VFoyVmZjbVNhRzE5ZXc3R0JxVks2d01sYlcwQWxmaGc3RTM4eWZDcE03MUhodXFvamNmUEZXOUJhOEpOa1lJ?oc=5",
-        "age_h": 24.1
+        "age_h": 55.3
       }
     ],
     "M&M": [
       {
+        "title": "Medtronic leads $38M round for Berlin Heals microcurrent cardiac implant - MassDevice",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUkxM0x3a21wMFRycEVpT1dnNnRzRno0d2N0cmVRTjJ6WUdzWHZfT2pqMHJDT1pETTRlU2NiOEJzQW5NWFVGVnRPQVhjMHcxY3Rjdm1Qa3NyY0FabktlZnNWNVZjVmIzYURCNXVTT2N6UTJFS2NjMTFPd1Z0azE4X2xCU3NiYmxyZHJaN2xDaHI?oc=5",
+        "age_h": 20.3
+      },
+      {
+        "title": "F1: McLaren seek to overturn Lando Norris' five-second penalty at Abu Dhabi Grand Prix - BBC",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10bkdYemZVTTVCTnZsNjVkUXcxd0t2SU5QRnpxNkp3NndqcW92WVRhX3NrYkhyR2pRZHRhT3BNa3E1TWFPcV9YSDhTbmtOM2d4c050UEgxNlJfejB3eGVFa1RtanlJbUQ3?oc=5",
+        "age_h": 18.4
+      },
+      {
         "title": "KitKat owner Nestl\u00e9 investigates cyber-attack as hackers \u2018demand $80m\u2019 - The Guardian",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGg1TDd1UHpscFRfa2xxWktkSExPMlFXd3VRR2Jsd3dTOWpqSW01bXZIelh4UXhUZGF6S2tDbWNkaHVXRmpvX3lsc3laZklOWEctUWs4bTFIZlNlSHBPTGZSdmhzYVJZMGVtUmVpR2V6TE1EaGlTd3RxNV9IaFNjWHE2V0RKNGdlZnF5ZUx1dEZ5LUhBZkRXYWhDcXlnYm9XQm5OX2VPdFAxTzdqLUF0Vkl4cWUtYVk?oc=5",
-        "age_h": 1.1
-      },
-      {
-        "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction - BBC",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MYVJqZlBCbDZ1S3UzTFFDQXd3Ymc4Um0xVTF0cVU2VEhkOEVRNFVKNnRMMnp6LWlTZUZCaVo1Q3FwSUlnQzZCYU56Y1N4YWlyaHc4bXExc0dUMXM?oc=5",
-        "age_h": 2.3
-      },
-      {
-        "title": "Uncle Nearest whiskey founders charged in $250 million fraud - CNBC",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcF9ZSkpIcWt3T011cU9EeGtpTWo5cTI5dUIzU3JEdzhJREZMWGxCTkNNWXlXYW1mMDBRelZETUgxcGFTazFPWUE4NTEtbmdlcGp6U20zWnlsa3ZFb2J4d2FlZzRmY3lIaEZjSWxvbkhoTlRVcGdsdlFqTXgwaXdaZUpB0gGHAUFVX3lxTFBySXhGclB3SUlTZGx6dUFWbmNGSEVJRG9RdWczM2s2YlhkTEhJYWVPdk1haEs5aGNQaC1fVHZGN2h2VmZSLTY1TTVDVUUzcGNtSmh4R1Fvam1OZEZIWkY5UTN0YmtQNDIxdkFkdW5SaF9UbGJ1Q0ZuX25qN3dESno1Q3V1ekhwbw?oc=5",
-        "age_h": 21.8
-      }
-    ],
-    "PNB": [
-      {
-        "title": "PNB Housing Finance Share Price - Live NSE: PNBHOUSING Stock Price & Chart - Upstox",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGdG1hczBZSEpzMzJfLXMzcUVqMkZMZ0tkN2FtREZ4bXJWXzJnNmJ4WlF5U3QzNUJyU3dvMjI3ek53Mjg1S2Z0UEpfUTVEa3d3Z24yRGlLQ2dZRTVyQU1hSmtma2tEM1VUMXc?oc=5",
-        "age_h": 101.6
-      }
-    ],
-    "UNOMINDA": [
-      {
-        "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNaEw4YlpSTGZ6UDd2cXVnQ1dhNG5Sb1hoMUU2WUEwQmV2MDg4aWFUMjU4OXZtc0hiX1dOMkN4Qmt3N25rdkJ2NzF1RGc0RW8yM1ZrcUQ3NjBaWUk2YWZ3TENDQXNHcmxDS1lPNEF2a01VMUVxWjdJZDZPdWllbmlzSENHTUtLY29FdjA3WFZMVnhWbDhLY29VS1ZqWGRHWWVMU1dNUXYxbGxsNFlST01RVktFWlNWZGJTRk45c29BaDg5YVMyamV1aFpDZ2w4cWdNbGViMi1laDZoSUw1X1QwODdXTEZSLUFncTVrUTU5cGJrODRkRzk2RUhRUWlVUVpUejBlbDBMa1RXV3B4Qk5WaDZGazMyNWdQUkduSkFqOXNXbVUyUDA3WlJXONIBsAJBVV95cUxNM3NyZFR6TXplRXdPMldYSG9kUDJ5LXk2RTRLcVB3S09nUUdySHFGR0w3SjFPOTRubExzQm9wT21zWVVtemwzeWhjNUYwR25TSXJHZ01RNGlyQ2kyS0ZHbTJHS3RRa2FJMFlRX2pfMHlka2pVTzFSR2xEMXRBQnhVbmExZW1hbnYtNVd3X0djRHR2Nno5RUx0LW90TDZ4a2l3bWFmMlAwa3YwMWh6ckYtWV84dklhbnhxeWJUelBsSVZaRWhxV1F2ZnlRWTJUeE5nNG1zVWh2dVdlSGhvN0dWQ01OYmN5X2toTGJsX0hoUFRtSEt5QlNRdG10MF9HUjNrQjdhaktxQTNRcGdHSG1CeERGMFJIWUREcUZ0LUVXT0FYUmhETGlhVkN1eDFZYXR4?oc=5",
-        "age_h": 106.7
+        "age_h": 26.8
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms",
-      "summary": "Tesla and SpaceX have abandoned merger talks after failing to agree on valuation and deal terms. The collapse raises questions about Tesla's standalone growth prospects and Musk's broader AI ambitions",
+      "title": "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms",
+      "summary": "The Indian government is planning to sell a stake worth up to 42.79 billion rupees ($462.44 million) in state-run Steel Authority of India, via an offer for sale, with the floor price set at 148 rupee",
       "age_h": 0.6
     },
     {
       "source": "Economic Times",
-      "title": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms",
-      "summary": "Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week lows on Tuesday as the Sensex plunged over 800 points from its intraday high, highlighting con",
-      "age_h": 0.9
-    },
-    {
-      "source": "Economic Times",
-      "title": "Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-ipo-chiratae-ventures-piramal-finance-among-investors-eyeing-big-returns/slideshow/136561022.cms",
-      "summary": "Fibe, formerly EarlySalary, will launch its Rs 1,418 crore IPO on December 10, offering investors an exit opportunity. Early backers, including Chiratae Ventures and Eight Roads, stand to earn returns",
-      "age_h": 1.3
-    },
-    {
-      "source": "Economic Times",
-      "title": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
-      "summary": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock\u2019s value. This decline follows a remar",
-      "age_h": 2.8
-    },
-    {
-      "source": "Livemint",
-      "title": "Castrol India open offer: Will Sebi intervene in  \u20b911.50 dividend deduction case? All about case and who raised it",
-      "link": "https://www.livemint.com/market/stock-market-news/castrol-india-open-offer-will-sebi-intervene-in-11-50-dividend-deduction-case-all-about-case-and-who-raised-it-11796732764496.html",
-      "summary": "Castrol India open offer: Securities and Exchange Board of India (SEBI) is reportedly considering intervention in Castrol India's open offer over the acquirers' decision to deduct  \u20b911.50 per share as",
-      "age_h": 0.5
-    },
-    {
-      "source": "Livemint",
-      "title": "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
-      "link": "https://www.livemint.com/market/stock-market-news/this-beaten-down-stock-under-rs-50-bags-orders-from-hdfc-bank-kanakia-should-investors-take-note-11796733723288.html",
-      "summary": "Vascon Engineers secured two domestic construction orders worth  \u20b9354 crore from HDFC Bank and Kanakia Transparent Developers. The projects are scheduled for completion within 36 and 24 months, respec",
-      "age_h": 0.5
-    },
-    {
-      "source": "Livemint",
-      "title": "Tata Steel's  \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?",
-      "link": "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html",
-      "summary": "Tata Steel's mandatory open offer for a 26% stake in APL Apollo Tubes will commence on January 15, 2027, and conclude on January 29, according to a public statement.",
+      "title": "AllCargo Logistics among 5 stocks with high 12-month forward upside, data shows",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/allcargo-logistics-among-5-stocks-with-high-12-month-forward-upside-data-shows/slideshow/136595507.cms",
+      "summary": "Trendlyne data identifies five stocks with estimated 12-month upside potential ranging from 95% to 346%. Allcargo Logistics leads with 346% upside, followed by Sterlite Technologies, Zaggle Prepaid Oc",
       "age_h": 1.6
     },
     {
+      "source": "Economic Times",
+      "title": "Deepinder Goyal, Radhakishan Damani among Hurun\u2019s top 10 self-made entrepreneurs. Who else made it to the list?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/deepinder-goyal-radhakishan-damani-among-huruns-top-10-self-made-entrepreneurs-who-else-made-it-to-the-list/slideshow/136595070.cms",
+      "summary": "Deepinder Goyal tops Hurun India's self-made 500 rankings for the second consecutive year. Lenskart, Groww, PhonePe, Laurus Labs and Meesho feature among the top 10, with Meesho recording the highest ",
+      "age_h": 2.0
+    },
+    {
+      "source": "Economic Times",
+      "title": "Eyeing overseas invtestment? These international mutual funds topped the 1-year performance charts",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/eyeing-overseas-invtestment-these-international-mutual-funds-topped-the-1-year-performance-charts/slideshow/136594180.cms",
+      "summary": "Six international mutual funds delivered one-year returns of 26% to nearly 38%, driven by exposure to US technology stocks, Taiwanese equities and global metal and energy companies.\u200b",
+      "age_h": 2.5
+    },
+    {
       "source": "Livemint",
-      "title": "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
-      "link": "https://www.livemint.com/market/stock-market-news/rbi-cuts-offshore-short-dollar-bets-by-up-to-20-billion-as-rupee-rebounds-3-in-november-11796727050701.html",
-      "summary": "RBI has begun reducing its currency-market intervention after the rupee rose about 3% in November, supported by foreign investment inflows, lower oil prices and measures against speculation.&amp;nbsp;",
-      "age_h": 1.9
+      "title": "Copper price prediction: How US Fed rate hike will impact copper prices in India and US? Experts' views",
+      "link": "https://www.livemint.com/market/commodities/copper-price-prediction-how-us-fed-rate-hike-will-impact-copper-prices-in-india-and-us-experts-views-11796826608368.html",
+      "summary": "Copper price prediction: On the London Metal Exchange (LME), copper rose 0.5% to $12,223.50 per tonne as of 10:22 am in Shanghai. Most other industrial metals also traded higher, with the exception of",
+      "age_h": 0.4
+    },
+    {
+      "source": "Livemint",
+      "title": "Nifty prediction for tomorrow: Bullish or bearish? Doji candle on chart; check support, resistance, RSI, OI data, PCR",
+      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-bullish-or-bearish-doji-candle-on-chart-check-support-resistance-rsi-oi-data-pcr-11796826125815.html",
+      "summary": "Nifty prediction for tomorrow by experts: Analysts said that Nifty may remain in consolidation phase for now. Nifty faced a stiff resistance at 26,000 while support is placed at 25,800. Meanwhile, Nif",
+      "age_h": 0.8
+    },
+    {
+      "source": "Livemint",
+      "title": "Tata Investment, Tata Chemicals shares in focus; Tata Sons plans IPO within 6 months of shareholder nod, says report",
+      "link": "https://www.livemint.com/market/stock-market-news/tata-investment-tata-chemicals-shares-in-focus-tata-sons-plans-ipo-within-6-months-of-shareholder-nod-says-report-11796824772413.html",
+      "summary": "Tata Sons plans to tell the RBI it intends to list within six months of shareholder approval, Reuters reported. The move could focus investor attention on listed group companies Tata Investment Corpor",
+      "age_h": 1.0
+    },
+    {
+      "source": "Livemint",
+      "title": "US Fed meeting rate hike outcome announcement speech: When and where to watch LIVE in India; check platform, IST timings",
+      "link": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-rate-hike-outcome-announcement-speech-when-and-where-to-watch-live-in-india-check-platform-ist-timings-11796822086248.html",
+      "summary": "US Fed meeting rate hike outcome announcement speech: The central bank is widely expected to raise interest rates by 25 basis points, taking the target range to 4%-4.25%",
+      "age_h": 1.4
     }
   ]
 }
