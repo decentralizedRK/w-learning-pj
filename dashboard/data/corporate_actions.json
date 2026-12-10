@@ -1,47 +1,47 @@
 {
-  "timestamp": "2026-12-09T15:18:24+00:00",
+  "timestamp": "2026-12-10T17:07:59+00:00",
   "events": [
     {
       "symbol": "PNB",
       "type": "earnings_date",
       "date": "2027-01-19",
       "detail": "Earnings Date",
-      "days_away": 41
+      "days_away": 40
     },
     {
       "symbol": "PHOENIXLTD",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 50
+      "days_away": 49
     },
     {
       "symbol": "CHOLAFIN",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 51
+      "days_away": 50
     },
     {
       "symbol": "GODREJPROP",
       "type": "earnings_date",
       "date": "2027-02-04",
       "detail": "Earnings Date",
-      "days_away": 57
+      "days_away": 56
     },
     {
       "symbol": "UNOMINDA",
       "type": "earnings_date",
       "date": "2027-02-04",
       "detail": "Earnings Date",
-      "days_away": 57
+      "days_away": 56
     },
     {
       "symbol": "DIVISLAB",
       "type": "earnings_date",
       "date": "2027-02-06",
       "detail": "Earnings Date",
-      "days_away": 59
+      "days_away": 58
     }
   ],
   "by_symbol": {
