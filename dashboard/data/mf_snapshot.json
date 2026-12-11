@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-10T11:03:43+05:30",
+  "timestamp": "2026-12-11T12:59:58+05:30",
   "total_invested": 1250170.67,
-  "total_current": 1462774.7,
-  "total_pnl": 212604.03,
-  "total_pnl_pct": 17.01,
+  "total_current": 1446620.25,
+  "total_pnl": 196449.58,
+  "total_pnl_pct": 15.71,
   "sip_recorded_today": false,
   "funds": [
     {
@@ -11,11 +11,11 @@
       "scheme_code": "151853",
       "units": 44985.483,
       "avg_nav": 15.8313,
-      "current_nav": 20.0557,
+      "current_nav": 19.7947,
       "invested": 712176.74,
-      "current": 902215.35,
-      "pnl": 190038.62,
-      "pnl_pct": 26.68,
+      "current": 890474.14,
+      "pnl": 178297.41,
+      "pnl_pct": 25.04,
       "sip_amount": 27500
     },
     {
@@ -23,11 +23,11 @@
       "scheme_code": "152243",
       "units": 42213.225,
       "avg_nav": 11.0621,
-      "current_nav": 11.1514,
+      "current_nav": 11.0584,
       "invested": 466966.32,
-      "current": 470736.56,
-      "pnl": 3770.24,
-      "pnl_pct": 0.81,
+      "current": 466810.73,
+      "pnl": -155.59,
+      "pnl_pct": -0.03,
       "sip_amount": 27500
     },
     {
@@ -35,11 +35,11 @@
       "scheme_code": "120503",
       "units": 315.16,
       "avg_nav": 79.42,
-      "current_nav": 119.7089,
+      "current_nav": 119.1465,
       "invested": 25030.01,
-      "current": 37727.46,
-      "pnl": 12697.45,
-      "pnl_pct": 50.73,
+      "current": 37550.21,
+      "pnl": 12520.2,
+      "pnl_pct": 50.02,
       "sip_amount": 0
     },
     {
@@ -47,11 +47,11 @@
       "scheme_code": "122639",
       "units": 536.342,
       "avg_nav": 85.7617,
-      "current_nav": 97.1308,
+      "current_nav": 96.5525,
       "invested": 45997.6,
-      "current": 52095.33,
-      "pnl": 6097.73,
-      "pnl_pct": 13.26,
+      "current": 51785.16,
+      "pnl": 5787.56,
+      "pnl_pct": 12.58,
       "sip_amount": 0
     }
   ]
