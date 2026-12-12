@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-12-11T18:32:59+00:00",
+  "ticker_news": {
+    "ATHERENERG": [
+      {
+        "title": "ATHER ENERGY LIMITED Share Price - Live NSE: ATHERENERG Stock Price & Chart - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBbmFLRldTRHpDM1JfX1ViYy15cGtDRHlKUnJCWmMyV2JRaU96UHIxYmh1Ui1DbmZaRVdsQWY3UHppNnZQNTl3em9zZk9aT0VSd0U1SHV6bTBIN1hMMlFlMUNIZlQxYTcyV2xB?oc=5",
+        "age_h": 10.0
+      }
+    ],
+    "GODREJPROP": [
+      {
+        "title": "Godrej Properties Share Price - Live NSE: GODREJPROP Stock Price & Chart - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiejNEYkNLQy03MDJYU3FIOXdPcWJKWE5GUURaSHp4UVpFNlgtajRVWTAwSEt6VHZoZUhQLUZVNDloZVM2RXludmp3T0dsdmV0OFF4MS1FX1dmWE00MEJZanRhTlF1TGdrNUhEVQ?oc=5",
+        "age_h": 66.2
+      }
+    ],
+    "KALYANKJIL": [
+      {
+        "title": "Kalyan Jewellers India Ltd. (KALYANKJIL) Share Price Rises 2.16% Today; Market Cap at Rs 69,920.67 Cr - Univest",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGlGZzJPOWZhdklKNDRiVHoxY0l2N0s3ZjM1WU1Bc0o5V2RIaTYyWFFXMlI2MDdSelhTZ1N2WnN2Sk9aVmRDWnZveWx0VFoyVmZjbVNhRzE5ZXc3R0JxVks2d01sYlcwQWxmaGc3RTM4eWZDcE03MUhodXFvamNmUEZXOUJhOEpOa1lJ?oc=5",
+        "age_h": 106.5
+      }
+    ],
+    "M&M": [
+      {
+        "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed - BBC",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUdzR0FjMGhDVUVucU5GTTdQa1p3YUZtOFppRWVkZnBDRUFkR0Z3clMxNmFhQkJpc3FhZ2Z3TjRVeFBfUDJiWTA3LU9wNFN2MTNSSnpOX3ptcWs?oc=5",
+        "age_h": 21.5
+      },
+      {
+        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman - TechCrunch",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTB6a09GR1Z2emdLNUduemRlRE0wUFljWmI2LXZ1RGVjclRsbU1ackhpUUFnYmQ0OU00NGM4LS03dGVhV1A2YnZhRlhXeTM4MXhfdTBvMTdqdWNaVWk3YUtlUkowVm5WdHBWZ0ZwNTJYS1NXVDVWV0RjZElLOFZJRzBqUWI3eGFRNHVJNUdCZkw1Z3hmaDh2bXpMS0V0UHRR?oc=5",
+        "age_h": 20.1
+      },
+      {
+        "title": "Diana\u2019s \u2018revenge dress\u2019 sells at New York City auction for a record $5.8m | Diana, Princess of Wales - The Guardian",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ09qcFZ3cC02LU5hZmFmSXZ6ei1mNlVmM0VWMEx1RGJEOUR2RHZVY3gxUkhhOXhseWV2Zkw4czdXZTVXYzdqZTdNZXF4NUxQOTZsNWVDRk1weHg1R2ozeERNYmhwUlhNaDVMYnBsS1ZZdXh0YzgxOWs1cHdoNFJ5bHcwZ2p1UFp0MHdyRA?oc=5",
+        "age_h": 50.0
+      }
+    ]
+  },
+  "market_headlines": [
+    {
+      "source": "Economic Times",
+      "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
+      "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming i",
+      "age_h": 3.8
+    },
+    {
+      "source": "Economic Times",
+      "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms",
+      "summary": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRH",
+      "age_h": 4.2
+    },
+    {
+      "source": "Economic Times",
+      "title": "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms",
+      "summary": "",
+      "age_h": 5.0
+    },
+    {
+      "source": "Economic Times",
+      "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms",
+      "summary": "Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman Shuwei Shao, accusing h",
+      "age_h": 6.1
+    },
+    {
+      "source": "Livemint",
+      "title": "IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday",
+      "link": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html",
+      "summary": "Indian Railway Finance Corporation became the first railway PSU and the 15th central public sector enterprise to receive Maharatna status. The company said it advanced from Miniratna-I to Maharatna in",
+      "age_h": 2.9
+    },
+    {
+      "source": "Livemint",
+      "title": "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
+      "link": "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
+      "summary": "The benchmark has closed above 26000 only once since early Jan as the level has been a technical and psychological hurdle for more than two years and will take time to be decisively breached , say exp",
+      "age_h": 3.4
+    },
+    {
+      "source": "Livemint",
+      "title": "IPO jackpots of 2026: 5 stocks that delivered up to 465% returns \u2014 Indo-MIM, Accretion Nutraveda to Devson Catalyst",
+      "link": "https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html",
+      "summary": "India\u2019s IPO market stayed active in 2026, with 248 BSE listings so far. Several stocks delivered strong gains from their issue prices, led by Vans Electroengineerings at nearly 465%. Of the mainboard ",
+      "age_h": 3.4
+    },
+    {
+      "source": "Livemint",
+      "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
+      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
+      "summary": "Nifty prediction for Monday, next week, December 14: Nifty currently holds above 20-DMA. Analysts said that Nifty has faced rejection from the resistance zone of 26,070\u201326,100 multiple times. Nifty ma",
+      "age_h": 3.6
+    }
+  ]
+}
