@@ -1,107 +1,155 @@
 {
-  "timestamp": "2026-12-11T18:32:59+00:00",
+  "timestamp": "2026-12-14T17:52:46+00:00",
   "ticker_news": {
     "ATHERENERG": [
       {
         "title": "ATHER ENERGY LIMITED Share Price - Live NSE: ATHERENERG Stock Price & Chart - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBbmFLRldTRHpDM1JfX1ViYy15cGtDRHlKUnJCWmMyV2JRaU96UHIxYmh1Ui1DbmZaRVdsQWY3UHppNnZQNTl3em9zZk9aT0VSd0U1SHV6bTBIN1hMMlFlMUNIZlQxYTcyV2xB?oc=5",
-        "age_h": 10.0
+        "age_h": 81.9
+      },
+      {
+        "title": "Ather Energy (NSEI:ATHERENERG) - Stock Analysis - Simply Wall St",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNnlFRjlwWTlxUGt0Yl9yc2phWUl0cjRRemVjMkUwbGZ0ZTVJeHQ0THVTNHBpVHR6U2VMajR5d21KNkpxN2dnZkZkSmJXV2J6Z1c5dVg0TExTLTFaZWczdERGYndqLXZjN25pUUVSZm02R1hVRlZ0aC10QVZnUXNXZ2phNFI?oc=5",
+        "age_h": 57.9
       }
     ],
-    "GODREJPROP": [
+    "DIVISLAB": [
       {
-        "title": "Godrej Properties Share Price - Live NSE: GODREJPROP Stock Price & Chart - Upstox",
+        "title": "Divis Laboratories Share Price - Live NSE: DIVISLAB Stock Price & Chart - Upstox",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiejNEYkNLQy03MDJYU3FIOXdPcWJKWE5GUURaSHp4UVpFNlgtajRVWTAwSEt6VHZoZUhQLUZVNDloZVM2RXludmp3T0dsdmV0OFF4MS1FX1dmWE00MEJZanRhTlF1TGdrNUhEVQ?oc=5",
-        "age_h": 66.2
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xZ0Zxem94U0owZ3BVakFqa2pfNl9wTU9iY2JvM19RblREM3hTRFJoUEZjZzU2SnpsenJQLS1rUGlzWnpCUXdfbVhfUGVxVVdPWDJaQjRiSzR2VVQwbnlwMXR0SWozR0Q0ZXMyR0NUQQ?oc=5",
+        "age_h": 81.9
       }
     ],
     "KALYANKJIL": [
       {
-        "title": "Kalyan Jewellers India Ltd. (KALYANKJIL) Share Price Rises 2.16% Today; Market Cap at Rs 69,920.67 Cr - Univest",
+        "title": "Kalyan Jewellers Share Price - Live NSE: KALYANKJIL Stock Price & Chart - Upstox",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGlGZzJPOWZhdklKNDRiVHoxY0l2N0s3ZjM1WU1Bc0o5V2RIaTYyWFFXMlI2MDdSelhTZ1N2WnN2Sk9aVmRDWnZveWx0VFoyVmZjbVNhRzE5ZXc3R0JxVks2d01sYlcwQWxmaGc3RTM4eWZDcE03MUhodXFvamNmUEZXOUJhOEpOa1lJ?oc=5",
-        "age_h": 106.5
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQa2xZSTJZNVZFNDk5SXA0SkFHZE5YSEYtRmpseFJLZHpxQnBydHdLVTNZanZLU3drTUI1QXpyV0pGelhRVlJFdHdMLUhwdDAtZmt1bk83UXcxWEF4ZkttbHUtZGRlLXNucDdPQ3Fka2g?oc=5",
+        "age_h": 81.9
       }
     ],
     "M&M": [
       {
-        "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed - BBC",
+        "title": "Rangers post \u00a314.7m loss despite \u00a310.9m profit on player sales - BBC",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUdzR0FjMGhDVUVucU5GTTdQa1p3YUZtOFppRWVkZnBDRUFkR0Z3clMxNmFhQkJpc3FhZ2Z3TjRVeFBfUDJiWTA3LU9wNFN2MTNSSnpOX3ptcWs?oc=5",
-        "age_h": 21.5
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xd0I3aE5SR1BvRmZlbUxyUmFVb0FaWXZCRHk3Mnh0S3RlYmpvTUZPVHh6SHdENlJZdlplZ2Z6OHFZNUZPSndCaUtGRDAwWF9yRjR0NXE1eEROeU13SjBtUV9EeTItTXBs?oc=5",
+        "age_h": 4.0
       },
       {
-        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman - TechCrunch",
+        "title": "New York Jewelers Accused of Evading Duty on $120M of Imports - Rapaport",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTB6a09GR1Z2emdLNUduemRlRE0wUFljWmI2LXZ1RGVjclRsbU1ackhpUUFnYmQ0OU00NGM4LS03dGVhV1A2YnZhRlhXeTM4MXhfdTBvMTdqdWNaVWk3YUtlUkowVm5WdHBWZ0ZwNTJYS1NXVDVWV0RjZElLOFZJRzBqUWI3eGFRNHVJNUdCZkw1Z3hmaDh2bXpMS0V0UHRR?oc=5",
-        "age_h": 20.1
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR1N2UkJrRVNwaVZUcHJ6dlg3bndNRDB4TFJhNU82U0VkYk5fWHYzaGpJZk9YOVRhRU4wMk0tTFBzc0p1OFRWX3VqS1NfUWh5d2luQU1ZaDRNUmJ2Yjh2M0p1LVFIVXY1YmgxQVNfY0Y3OWV2bXFzeGExS09zS2s0eXlPZ05idHNnTlhVMjc5M2E?oc=5",
+        "age_h": 26.1
       },
       {
-        "title": "Diana\u2019s \u2018revenge dress\u2019 sells at New York City auction for a record $5.8m | Diana, Princess of Wales - The Guardian",
+        "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online - The Guardian",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ09qcFZ3cC02LU5hZmFmSXZ6ei1mNlVmM0VWMEx1RGJEOUR2RHZVY3gxUkhhOXhseWV2Zkw4czdXZTVXYzdqZTdNZXF4NUxQOTZsNWVDRk1weHg1R2ozeERNYmhwUlhNaDVMYnBsS1ZZdXh0YzgxOWs1cHdoNFJ5bHcwZ2p1UFp0MHdyRA?oc=5",
-        "age_h": 50.0
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGNlcGpyUFRiclRwWHNyQS1IdU1MS1pMMXRoSV8zd0NDRWJqc3RmMnZNRUdUUzVXOTZnYVZXZlFlQTBDaDFiRWp4ZEpTSGwwbVNhNnRTU1RJVTJjV3RhNVQzdTEtallRNGU3Z0RzV055V3FyLVdLMDJJamNGYlljTzQ1SHRuTEVBNU5GaVpEeEY2c3NiQVpoRUpya0NzTTc5cDRscmRDOHdWSFF5ZE9fU3VTX1dhRTBYOXlHQWlTTERzZnU1Wk5jWTJCYWdBSlE?oc=5",
+        "age_h": 18.4
+      }
+    ],
+    "MAHABANK": [
+      {
+        "title": "MAHABANK Share Price Today - Bank of Maharashtra on NSE/BSE - scanx.trade",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYVl6STljQklBa3Q5NW1xalUwS0VDMEJ1ek4wOVRtT2RDeXVyUkswTzdGS2t3VHZoZnNnUXpEaklZc1Jzcm1ya3BmTklUMWVVZXYycHJCY0NRVFQ4eFhiYg?oc=5",
+        "age_h": 74.9
+      },
+      {
+        "title": "Bank of Maharashtra Share Price Today - Bank of Maharashtra Stock Price Live NSE/BSE - CNBC TV18",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2pUSjlNY3NXdV82allqOFJJS2poSUQxSURVTzN3bEFxQXVlZV9Qa3JFSjlNNmNyUGRjR0g1ZXFsdTRuR2p0cjdhMVBXSXFZdUxGYVppd05tcWZJdVpJVVk2UGZPZ2RsY1BNSWhiRmhtNFhaTGhXNU51a2dKeUZGQUJR?oc=5",
+        "age_h": 79.4
+      }
+    ],
+    "PHOENIXLTD": [
+      {
+        "title": "PHOENIXLTD Share Price Today - Phoenix Mills on NSE/BSE - scanx.trade",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56UHFHNnh1MHdRRmVueWd3Vy14ZFVRcGtTRWttUlZZM2dQNHQ5ZFBvS2d4UHJmamFaUlM2UEFaaEg1TjU4anVDOGkya0twQ0V3aGh3TGQ4Vm8?oc=5",
+        "age_h": 55.4
+      }
+    ],
+    "PNB": [
+      {
+        "title": "Punjab National Bank (PNB.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rR1htRzN0YVlXc1RidzUwUVBVV2tET1dPRjlSS1k2aENmeEN6WFJGeUxhczlVZDhrNTBKbk1QQW1samI0MnJqamUyVnlObXNTZFhGUg?oc=5",
+        "age_h": 79.7
+      },
+      {
+        "title": "PNB Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEd3bVNaSFZNTU5hSnFMUTdWdWpwcmpzZGV3azlFVUpvMXNwVVk0bU0tcTRMazZrTVAtQURCazZ1QVMtWEFaT0pGczY4emRUZkVuUHppREstaTUwVzgwejJmZVFRQ0dUaUFObm5JdjlfSUQtbk4wQlF6NkpUQVF4OVR6b1JOSUdWYVBUN1RWWnRxMk5mQ1BIYkdR?oc=5",
+        "age_h": 81.9
+      },
+      {
+        "title": "PNB Gilt Share Price - Live NSE: PNBGILTS Stock Price & Chart - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vU1J1UUFNeU5HamVqbUFBWUpwNUNuOS1mdVdZM3VsN01sdnZzcFlTUU1FTk8wc1ZwbkJRendndXpmeHhZNHBJNUZMWlg5ejVQcXpmMjlRNFNjRFotVDBZLXg5eURTMWs?oc=5",
+        "age_h": 81.9
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
-      "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming i",
-      "age_h": 3.8
+      "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
+      "summary": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and tech",
+      "age_h": 2.2
     },
     {
       "source": "Economic Times",
-      "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms",
-      "summary": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRH",
-      "age_h": 4.2
+      "title": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
+      "summary": "Wall Street's main indexes climbed on Monday as technology and semiconductor shares rebounded from last week's declines. Investors revisited concerns over AI spending and financing ahead of results fr",
+      "age_h": 3.2
     },
     {
       "source": "Economic Times",
-      "title": "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms",
+      "title": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
       "summary": "",
+      "age_h": 4.7
+    },
+    {
+      "source": "Economic Times",
+      "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+      "summary": "SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be we",
       "age_h": 5.0
     },
     {
-      "source": "Economic Times",
-      "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms",
-      "summary": "Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman Shuwei Shao, accusing h",
-      "age_h": 6.1
+      "source": "Livemint",
+      "title": "MCX gold prices in India fall for third day, down  \u20b92,000 per 10 grams. Is  \u20b91.23 lakh the next crucial support?",
+      "link": "https://www.livemint.com/market/commodities/mcx-gold-prices-in-india-fall-for-third-day-down-rs-2-000-per-10-grams-is-rs-1-23-lakh-the-next-crucial-support-11797265282980.html",
+      "summary": "Gold and silver prices fell for a third session on the MCX, extending last week\u2019s losses. A rising dollar, expectations of interest-rate increases by major central banks and a stronger rupee added pre",
+      "age_h": 1.3
     },
     {
       "source": "Livemint",
-      "title": "IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday",
-      "link": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html",
-      "summary": "Indian Railway Finance Corporation became the first railway PSU and the 15th central public sector enterprise to receive Maharatna status. The company said it advanced from Miniratna-I to Maharatna in",
-      "age_h": 2.9
+      "title": "Gold vs oil vs Dollar in 2026: How Iran war upended forecasts and reshaped global markets for investors worldwide",
+      "link": "https://www.livemint.com/market/commodities/oil-gold-vs-dollar-in-2026-how-the-iran-war-upended-forecasts-and-reshaped-global-markets-for-investors-worldwide-11797259886027.html",
+      "summary": "The US-Israel war on Iran upended 2026 forecasts for oil, gold and the dollar. Brent surged above expectations after disruptions to the Strait of Hormuz, while investors sought safety in the dollar. G",
+      "age_h": 1.7
     },
     {
       "source": "Livemint",
-      "title": "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
-      "link": "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
-      "summary": "The benchmark has closed above 26000 only once since early Jan as the level has been a technical and psychological hurdle for more than two years and will take time to be decisively breached , say exp",
+      "title": "SEBI reportedly plans regulated pre-IPO trading: Will investors finally get an alternative to the grey market?",
+      "link": "https://www.livemint.com/market/stock-market-news/sebi-reportedly-plans-regulated-pre-ipo-trading-will-investors-finally-get-an-alternative-to-the-grey-market-11797259205491.html",
+      "summary": "SEBI is developing a framework for regulated trading in pre-IPO shares, aiming to offer investors a transparent alternative to the grey market without undermining stock exchange listings.&amp;nbsp;",
+      "age_h": 2.1
+    },
+    {
+      "source": "Livemint",
+      "title": "Oracle stock: How much do investors need to earn $500 a month in dividends ahead of Q2 earnings? stock down 50% in 2026",
+      "link": "https://www.livemint.com/market/stock-market-news/oracle-stock-how-much-do-investors-need-to-earn-500-a-month-in-dividends-ahead-of-q2-earnings-stock-down-50-in-2026-11797257129787.html",
+      "summary": "Oracle shares are down 50% in 2026 and nearly 72% below their September 2025 record high after a recent sell-off erased some gains. Ahead of its quarterly results, investors are weighing its 2.06% div",
       "age_h": 3.4
-    },
-    {
-      "source": "Livemint",
-      "title": "IPO jackpots of 2026: 5 stocks that delivered up to 465% returns \u2014 Indo-MIM, Accretion Nutraveda to Devson Catalyst",
-      "link": "https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html",
-      "summary": "India\u2019s IPO market stayed active in 2026, with 248 BSE listings so far. Several stocks delivered strong gains from their issue prices, led by Vans Electroengineerings at nearly 465%. Of the mainboard ",
-      "age_h": 3.4
-    },
-    {
-      "source": "Livemint",
-      "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
-      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
-      "summary": "Nifty prediction for Monday, next week, December 14: Nifty currently holds above 20-DMA. Analysts said that Nifty has faced rejection from the resistance zone of 26,070\u201326,100 multiple times. Nifty ma",
-      "age_h": 3.6
     }
   ]
 }
