@@ -1,69 +1,141 @@
 {
-  "timestamp": "2026-12-14T17:52:51+00:00",
+  "timestamp": "2026-12-15T21:59:48+00:00",
   "events": [
     {
-      "symbol": "PNB",
+      "symbol": "ETERNAL",
       "type": "earnings_date",
-      "date": "2027-01-19",
+      "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 36
+      "days_away": 37
     },
     {
-      "symbol": "PHOENIXLTD",
+      "symbol": "MCX",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 37
+    },
+    {
+      "symbol": "AXISBANK",
+      "type": "earnings_date",
+      "date": "2027-01-25",
+      "detail": "Earnings Date",
+      "days_away": 41
+    },
+    {
+      "symbol": "MAXHEALTH",
       "type": "earnings_date",
       "date": "2027-01-28",
+      "detail": "Earnings Date",
+      "days_away": 44
+    },
+    {
+      "symbol": "BANKBARODA",
+      "type": "earnings_date",
+      "date": "2027-01-29",
       "detail": "Earnings Date",
       "days_away": 45
     },
     {
-      "symbol": "CHOLAFIN",
+      "symbol": "GLENMARK",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 46
+      "days_away": 45
     },
     {
-      "symbol": "GODREJPROP",
+      "symbol": "FORTIS",
       "type": "earnings_date",
-      "date": "2027-02-04",
-      "detail": "Earnings Date",
-      "days_away": 52
-    },
-    {
-      "symbol": "UNOMINDA",
-      "type": "earnings_date",
-      "date": "2027-02-04",
-      "detail": "Earnings Date",
-      "days_away": 52
-    },
-    {
-      "symbol": "DIVISLAB",
-      "type": "earnings_date",
-      "date": "2027-02-06",
-      "detail": "Earnings Date",
-      "days_away": 54
-    },
-    {
-      "symbol": "M&M",
-      "type": "earnings_date",
-      "date": "2027-02-11",
+      "date": "2027-02-12",
       "detail": "Earnings Date",
       "days_away": 59
     }
   ],
   "by_symbol": {
-    "ATHERENERG": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": []
-      }
-    },
-    "CHOLAFIN": {
+    "ANGELONE": {
       "dividends": [
         {
           "date": "2026-07-21",
-          "amount": 0.7
+          "amount": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "amount": 1.4
+        }
+      ],
+      "splits": [
+        {
+          "date": "2026-02-26",
+          "ratio": "10.0"
+        }
+      ],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-10-22"
+      }
+    },
+    "AXISBANK": {
+      "dividends": [
+        {
+          "date": "2026-07-10",
+          "amount": 1.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-25"
+        ],
+        "Ex-Dividend Date": "2026-07-10"
+      }
+    },
+    "BANKBARODA": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-29"
+        ],
+        "Ex-Dividend Date": "2026-06-05"
+      }
+    },
+    "BANKINDIA": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-05-29"
+      }
+    },
+    "ETERNAL": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ]
+      }
+    },
+    "FORTIS": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 1.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-12"
+        ],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "GLENMARK": {
+      "dividends": [
+        {
+          "date": "2026-08-31",
+          "amount": 2.5
         }
       ],
       "splits": [],
@@ -71,65 +143,7 @@
         "Earnings Date": [
           "2027-01-29"
         ],
-        "Ex-Dividend Date": "2026-07-21"
-      }
-    },
-    "DIVISLAB": {
-      "dividends": [
-        {
-          "date": "2026-07-24",
-          "amount": 30.0
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-06"
-        ],
-        "Ex-Dividend Date": "2026-07-24"
-      }
-    },
-    "GODREJPROP": {
-      "dividends": [
-        {
-          "date": "2026-07-28",
-          "amount": 10.0
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-04"
-        ],
-        "Ex-Dividend Date": "2026-07-28"
-      }
-    },
-    "KALYANKJIL": {
-      "dividends": [
-        {
-          "date": "2026-09-11",
-          "amount": 2.5
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [],
-        "Ex-Dividend Date": "2026-09-11"
-      }
-    },
-    "M&M": {
-      "dividends": [
-        {
-          "date": "2026-07-03",
-          "amount": 33.0
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-11"
-        ],
-        "Ex-Dividend Date": "2026-07-03"
+        "Ex-Dividend Date": "2026-08-31"
       }
     },
     "MAHABANK": {
@@ -140,11 +154,11 @@
         "Ex-Dividend Date": "2026-06-05"
       }
     },
-    "PHOENIXLTD": {
+    "MAXHEALTH": {
       "dividends": [
         {
-          "date": "2026-09-11",
-          "amount": 2.5
+          "date": "2026-07-03",
+          "amount": 2.0
         }
       ],
       "splits": [],
@@ -152,27 +166,27 @@
         "Earnings Date": [
           "2027-01-28"
         ],
-        "Ex-Dividend Date": "2026-09-11"
+        "Ex-Dividend Date": "2026-07-03"
       }
     },
-    "PNB": {
-      "dividends": [],
-      "splits": [],
+    "MCX": {
+      "dividends": [
+        {
+          "date": "2026-08-28",
+          "amount": 8.0
+        }
+      ],
+      "splits": [
+        {
+          "date": "2026-01-02",
+          "ratio": "5.0"
+        }
+      ],
       "calendar": {
         "Earnings Date": [
-          "2027-01-19"
+          "2027-01-21"
         ],
-        "Ex-Dividend Date": "2026-06-12"
-      }
-    },
-    "UNOMINDA": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-04"
-        ],
-        "Ex-Dividend Date": "2026-05-29"
+        "Ex-Dividend Date": "2026-08-28"
       }
     }
   }
