@@ -1,206 +1,206 @@
 {
-  "timestamp": "2026-12-12T04:52:25",
+  "timestamp": "2026-12-15T09:12:57",
   "portfolio_actions": [],
   "entry_signals": [
     {
-      "symbol": "DIVISLAB",
-      "action": "ENTRY SIGNAL",
-      "score": 0.833,
-      "rsi": 68.6,
-      "adx": 41.8,
-      "segment": "other",
-      "close": 11203.0,
-      "reason": "RSI neutral, strong trend (ADX 42), n/a"
-    },
-    {
-      "symbol": "CHOLAFIN",
-      "action": "ENTRY SIGNAL",
-      "score": 0.808,
-      "rsi": 62.8,
-      "adx": 44.2,
-      "segment": "other",
-      "close": 1831.0,
-      "reason": "RSI neutral, strong trend (ADX 44), n/a"
-    },
-    {
-      "symbol": "MAHABANK",
+      "symbol": "ANGELONE",
       "action": "WATCH",
-      "score": 0.805,
-      "rsi": 72.4,
-      "adx": 35.9,
-      "segment": "other",
-      "close": 97.55999755859375,
-      "reason": "RSI overbought, strong trend (ADX 36), n/a"
-    },
-    {
-      "symbol": "PNB",
-      "action": "WATCH",
-      "score": 0.8,
-      "rsi": 73.3,
-      "adx": 49.3,
-      "segment": "other",
-      "close": 149.75,
-      "reason": "RSI overbought, strong trend (ADX 49), n/a"
-    },
-    {
-      "symbol": "ATHERENERG",
-      "action": "WATCH",
-      "score": 0.787,
-      "rsi": 73.8,
-      "adx": 41.0,
-      "segment": "other",
-      "close": 1979.199951171875,
-      "reason": "RSI overbought, strong trend (ADX 41), n/a"
-    },
-    {
-      "symbol": "M&M",
-      "action": "ENTRY SIGNAL",
-      "score": 0.785,
-      "rsi": 69.1,
-      "adx": 54.2,
-      "segment": "largecap",
-      "close": 3487.39990234375,
-      "reason": "RSI neutral, strong trend (ADX 54), n/a"
-    },
-    {
-      "symbol": "PHOENIXLTD",
-      "action": "ENTRY SIGNAL",
-      "score": 0.771,
-      "rsi": 69.5,
-      "adx": 40.5,
-      "segment": "midcap",
-      "close": 2276.199951171875,
-      "reason": "RSI neutral, strong trend (ADX 40), n/a"
-    },
-    {
-      "symbol": "UNOMINDA",
-      "action": "ENTRY SIGNAL",
-      "score": 0.765,
-      "rsi": 64.8,
-      "adx": 41.7,
-      "segment": "midcap",
-      "close": 1356.9000244140625,
-      "reason": "RSI neutral, strong trend (ADX 42), n/a"
-    },
-    {
-      "symbol": "KALYANKJIL",
-      "action": "ENTRY SIGNAL",
-      "score": 0.764,
-      "rsi": 59.3,
-      "adx": 35.7,
-      "segment": "midcap",
-      "close": 652.9000244140625,
-      "reason": "RSI neutral, strong trend (ADX 36), n/a"
-    },
-    {
-      "symbol": "GODREJPROP",
-      "action": "ENTRY SIGNAL",
-      "score": 0.754,
-      "rsi": 69.7,
-      "adx": 38.7,
-      "segment": "midcap",
-      "close": 1923.0,
-      "reason": "RSI neutral, strong trend (ADX 39), n/a"
-    },
-    {
-      "symbol": "MOTILALOFS",
-      "action": "WATCH",
-      "score": 0.736,
-      "rsi": 70.2,
-      "adx": 32.4,
-      "segment": "midcap",
-      "close": 1235.0,
-      "reason": "RSI overbought, strong trend (ADX 32), n/a"
-    },
-    {
-      "symbol": "360ONE",
-      "action": "ENTRY SIGNAL",
-      "score": 0.728,
-      "rsi": 66.7,
-      "adx": 44.4,
-      "segment": "midcap",
-      "close": 1201.1500244140625,
-      "reason": "RSI neutral, strong trend (ADX 44), n/a"
-    },
-    {
-      "symbol": "LICHSGFIN",
-      "action": "ENTRY SIGNAL",
-      "score": 0.719,
-      "rsi": 67.1,
-      "adx": 34.9,
-      "segment": "midcap",
-      "close": 606.0,
-      "reason": "RSI neutral, strong trend (ADX 35), n/a"
+      "score": 0.897,
+      "rsi": 74.8,
+      "adx": 49.6,
+      "segment": "smallcap",
+      "close": 406.0,
+      "reason": "RSI overbought, strong trend (ADX 50), n/a"
     },
     {
       "symbol": "GLENMARK",
       "action": "ENTRY SIGNAL",
-      "score": 0.703,
-      "rsi": 67.1,
-      "adx": 39.7,
+      "score": 0.869,
+      "rsi": 63.9,
+      "adx": 58.0,
       "segment": "midcap",
-      "close": 2657.0,
-      "reason": "RSI neutral, strong trend (ADX 40), n/a"
+      "close": 2953.89990234375,
+      "reason": "RSI neutral, strong trend (ADX 58), n/a"
+    },
+    {
+      "symbol": "MAHABANK",
+      "action": "ENTRY SIGNAL",
+      "score": 0.833,
+      "rsi": 64.8,
+      "adx": 44.4,
+      "segment": "other",
+      "close": 103.9800033569336,
+      "reason": "RSI neutral, strong trend (ADX 44), n/a"
     },
     {
       "symbol": "BANKINDIA",
-      "action": "WATCH",
-      "score": 0.697,
-      "rsi": 66.4,
-      "adx": 35.8,
+      "action": "ENTRY SIGNAL",
+      "score": 0.831,
+      "rsi": 63.3,
+      "adx": 50.9,
       "segment": "midcap",
-      "close": 159.00999450683594,
-      "reason": "RSI neutral, strong trend (ADX 36), n/a"
+      "close": 173.11000061035156,
+      "reason": "RSI neutral, strong trend (ADX 51), n/a"
     },
     {
-      "symbol": "SBIN",
-      "action": "WATCH",
-      "score": 0.691,
-      "rsi": 70.4,
-      "adx": 57.2,
+      "symbol": "AXISBANK",
+      "action": "ENTRY SIGNAL",
+      "score": 0.765,
+      "rsi": 66.0,
+      "adx": 51.3,
       "segment": "largecap",
-      "close": 1132.6500244140625,
-      "reason": "RSI overbought, strong trend (ADX 57), n/a"
+      "close": 1462.9000244140625,
+      "reason": "RSI neutral, strong trend (ADX 51), n/a"
     },
     {
-      "symbol": "MARICO",
-      "action": "WATCH",
-      "score": 0.685,
-      "rsi": 68.5,
-      "adx": 40.4,
-      "segment": "midcap",
-      "close": 919.5,
-      "reason": "RSI neutral, strong trend (ADX 40), n/a"
+      "symbol": "MAXHEALTH",
+      "action": "ENTRY SIGNAL",
+      "score": 0.744,
+      "rsi": 63.8,
+      "adx": 38.5,
+      "segment": "largecap",
+      "close": 1094.300048828125,
+      "reason": "RSI neutral, strong trend (ADX 38), n/a"
     },
     {
-      "symbol": "LODHA",
+      "symbol": "ETERNAL",
       "action": "WATCH",
-      "score": 0.675,
-      "rsi": 63.9,
-      "adx": 31.4,
+      "score": 0.742,
+      "rsi": 71.5,
+      "adx": 38.7,
+      "segment": "largecap",
+      "close": 405.29998779296875,
+      "reason": "RSI overbought, strong trend (ADX 39), n/a"
+    },
+    {
+      "symbol": "FORTIS",
+      "action": "ENTRY SIGNAL",
+      "score": 0.74,
+      "rsi": 65.2,
+      "adx": 29.5,
       "segment": "midcap",
-      "close": 1219.0,
-      "reason": "RSI neutral, strong trend (ADX 31), n/a"
+      "close": 892.7999877929688,
+      "reason": "RSI neutral, moderate trend (ADX 30), n/a"
+    },
+    {
+      "symbol": "MCX",
+      "action": "ENTRY SIGNAL",
+      "score": 0.731,
+      "rsi": 67.1,
+      "adx": 38.3,
+      "segment": "midcap",
+      "close": 4127.0,
+      "reason": "RSI neutral, strong trend (ADX 38), n/a"
     },
     {
       "symbol": "BANKBARODA",
       "action": "WATCH",
-      "score": 0.67,
-      "rsi": 64.6,
-      "adx": 39.5,
+      "score": 0.694,
+      "rsi": 66.7,
+      "adx": 42.5,
       "segment": "other",
-      "close": 275.5799865722656,
+      "close": 294.5,
+      "reason": "RSI neutral, strong trend (ADX 42), n/a"
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "action": "WATCH",
+      "score": 0.692,
+      "rsi": 74.1,
+      "adx": 46.5,
+      "segment": "midcap",
+      "close": 1309.5,
+      "reason": "RSI overbought, strong trend (ADX 46), n/a"
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "action": "WATCH",
+      "score": 0.692,
+      "rsi": 71.8,
+      "adx": 29.8,
+      "segment": "midcap",
+      "close": 2775.0,
+      "reason": "RSI overbought, moderate trend (ADX 30), n/a"
+    },
+    {
+      "symbol": "360ONE",
+      "action": "WATCH",
+      "score": 0.69,
+      "rsi": 67.3,
+      "adx": 38.5,
+      "segment": "midcap",
+      "close": 1285.0,
+      "reason": "RSI neutral, strong trend (ADX 39), n/a"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "action": "WATCH",
+      "score": 0.688,
+      "rsi": 67.1,
+      "adx": 45.8,
+      "segment": "largecap",
+      "close": 875.0,
+      "reason": "RSI neutral, strong trend (ADX 46), n/a"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "action": "WATCH",
+      "score": 0.685,
+      "rsi": 62.3,
+      "adx": 40.1,
+      "segment": "largecap",
+      "close": 2184.800048828125,
       "reason": "RSI neutral, strong trend (ADX 40), n/a"
     },
     {
-      "symbol": "PRESTIGE",
+      "symbol": "HAL",
       "action": "WATCH",
-      "score": 0.664,
-      "rsi": 64.2,
-      "adx": 32.2,
+      "score": 0.676,
+      "rsi": 70.9,
+      "adx": 32.8,
+      "segment": "other",
+      "close": 5490.5,
+      "reason": "RSI overbought, strong trend (ADX 33), n/a"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "action": "WATCH",
+      "score": 0.668,
+      "rsi": 67.7,
+      "adx": 41.8,
+      "segment": "largecap",
+      "close": 8328.0,
+      "reason": "RSI neutral, strong trend (ADX 42), n/a"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "action": "WATCH",
+      "score": 0.649,
+      "rsi": 63.5,
+      "adx": 62.3,
+      "segment": "largecap",
+      "close": 522.4000244140625,
+      "reason": "RSI neutral, strong trend (ADX 62), n/a"
+    },
+    {
+      "symbol": "CIPLA",
+      "action": "WATCH",
+      "score": 0.648,
+      "rsi": 70.9,
+      "adx": 39.7,
+      "segment": "largecap",
+      "close": 1508.5,
+      "reason": "RSI overbought, strong trend (ADX 40), n/a"
+    },
+    {
+      "symbol": "PETRONET",
+      "action": "WATCH",
+      "score": 0.637,
+      "rsi": 68.1,
+      "adx": 41.4,
       "segment": "midcap",
-      "close": 1687.0,
-      "reason": "RSI neutral, strong trend (ADX 32), n/a"
+      "close": 347.95001220703125,
+      "reason": "RSI neutral, strong trend (ADX 41), n/a"
     }
   ]
 }
