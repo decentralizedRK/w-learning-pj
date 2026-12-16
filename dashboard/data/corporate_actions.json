@@ -1,54 +1,61 @@
 {
-  "timestamp": "2026-12-15T21:59:48+00:00",
+  "timestamp": "2026-12-16T13:40:34+00:00",
   "events": [
     {
-      "symbol": "ETERNAL",
+      "symbol": "CIPLA",
       "type": "earnings_date",
       "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 36
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "type": "earnings_date",
+      "date": "2027-01-22",
       "detail": "Earnings Date",
       "days_away": 37
     },
     {
-      "symbol": "MCX",
-      "type": "earnings_date",
-      "date": "2027-01-21",
-      "detail": "Earnings Date",
-      "days_away": 37
-    },
-    {
-      "symbol": "AXISBANK",
-      "type": "earnings_date",
-      "date": "2027-01-25",
-      "detail": "Earnings Date",
-      "days_away": 41
-    },
-    {
-      "symbol": "MAXHEALTH",
+      "symbol": "SUNPHARMA",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 44
+      "days_away": 43
     },
     {
       "symbol": "BANKBARODA",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 45
+      "days_away": 44
     },
     {
       "symbol": "GLENMARK",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 45
+      "days_away": 44
     },
     {
-      "symbol": "FORTIS",
+      "symbol": "EICHERMOT",
       "type": "earnings_date",
-      "date": "2027-02-12",
+      "date": "2027-02-10",
       "detail": "Earnings Date",
-      "days_away": 59
+      "days_away": 56
+    },
+    {
+      "symbol": "BHARATFORG",
+      "type": "earnings_date",
+      "date": "2027-02-11",
+      "detail": "Earnings Date",
+      "days_away": 57
+    },
+    {
+      "symbol": "HAL",
+      "type": "earnings_date",
+      "date": "2027-02-11",
+      "detail": "Earnings Date",
+      "days_away": 57
     }
   ],
   "by_symbol": {
@@ -74,21 +81,6 @@
         "Ex-Dividend Date": "2026-10-22"
       }
     },
-    "AXISBANK": {
-      "dividends": [
-        {
-          "date": "2026-07-10",
-          "amount": 1.0
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-01-25"
-        ],
-        "Ex-Dividend Date": "2026-07-10"
-      }
-    },
     "BANKBARODA": {
       "dividends": [],
       "splits": [],
@@ -99,36 +91,44 @@
         "Ex-Dividend Date": "2026-06-05"
       }
     },
-    "BANKINDIA": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [],
-        "Ex-Dividend Date": "2026-05-29"
-      }
-    },
-    "ETERNAL": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-01-21"
-        ]
-      }
-    },
-    "FORTIS": {
+    "BHARATFORG": {
       "dividends": [
         {
-          "date": "2026-07-24",
-          "amount": 1.0
+          "date": "2026-07-03",
+          "amount": 6.5
         }
       ],
       "splits": [],
       "calendar": {
         "Earnings Date": [
-          "2027-02-12"
+          "2027-02-11"
         ],
-        "Ex-Dividend Date": "2026-07-24"
+        "Ex-Dividend Date": "2026-07-03"
+      }
+    },
+    "CIPLA": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ],
+        "Ex-Dividend Date": "2026-06-05"
+      }
+    },
+    "EICHERMOT": {
+      "dividends": [
+        {
+          "date": "2026-07-31",
+          "amount": 82.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-10"
+        ],
+        "Ex-Dividend Date": "2026-07-31"
       }
     },
     "GLENMARK": {
@@ -146,6 +146,36 @@
         "Ex-Dividend Date": "2026-08-31"
       }
     },
+    "HAL": {
+      "dividends": [
+        {
+          "date": "2026-08-14",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-11"
+        ],
+        "Ex-Dividend Date": "2026-08-14"
+      }
+    },
+    "LAURUSLABS": {
+      "dividends": [
+        {
+          "date": "2026-11-06",
+          "amount": 1.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-22"
+        ],
+        "Ex-Dividend Date": "2026-11-06"
+      }
+    },
     "MAHABANK": {
       "dividends": [],
       "splits": [],
@@ -154,11 +184,11 @@
         "Ex-Dividend Date": "2026-06-05"
       }
     },
-    "MAXHEALTH": {
+    "SUNPHARMA": {
       "dividends": [
         {
-          "date": "2026-07-03",
-          "amount": 2.0
+          "date": "2026-07-07",
+          "amount": 5.0
         }
       ],
       "splits": [],
@@ -166,27 +196,7 @@
         "Earnings Date": [
           "2027-01-28"
         ],
-        "Ex-Dividend Date": "2026-07-03"
-      }
-    },
-    "MCX": {
-      "dividends": [
-        {
-          "date": "2026-08-28",
-          "amount": 8.0
-        }
-      ],
-      "splits": [
-        {
-          "date": "2026-01-02",
-          "ratio": "5.0"
-        }
-      ],
-      "calendar": {
-        "Earnings Date": [
-          "2027-01-21"
-        ],
-        "Ex-Dividend Date": "2026-08-28"
+        "Ex-Dividend Date": "2026-07-07"
       }
     }
   }
