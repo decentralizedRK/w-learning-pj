@@ -1,34 +1,60 @@
 {
-  "timestamp": "2026-12-16T13:40:29+00:00",
+  "timestamp": "2026-12-17T08:44:48+00:00",
   "ticker_news": {
     "ANGELONE": [
       {
         "title": "ANGELONE Share Price Today - Angel One on NSE/BSE - scanx.trade",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Xb2dIYWxpVUlSQ1RhdnpCclF1ZTUyX1htMnVVaWlfaHFmSEVYYmxLc3BBeG9IQ19tQkg2NDU5R3J5Ynp5N01sdW9haHhmNGEyajNIWmh1NVU?oc=5",
-        "age_h": 59.2
+        "age_h": 49.6
       },
       {
         "title": "Angel One shares climb 5% on reports of scrapping of LTCG tax in Budget 2027 | Should you buy, sell or hold? - Livemint",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzRYN2E5ZjBxQi1KNjJ2SndBR0tvTk1nX2h3eU1wb1pxbVR6QkxFdXJrRHdEMnI2X0xYdngwc0oxMTlfM2k5Zl9vNE5wT2ZVdjJhUW1ZN1loMktsdVpEdlZSTFJpWXJRdERRUThBTE0wQ3hhRGhiNVdOQVhxSG1YRUZ0d1B4WjNQbEdUM18xWi14MkN2c0RaSVpLYndfWkxXMFNMQmR1VWI3Z1JTUGdZbTdVUGRuNmpkSFBLV1VLZlM4Nk4wbTE1Ujg1cUV1cUdoM2R5dkdXMG9zX3JYUThkV0hIYXY3dVdzN0h6MzZjME1QNnYwaF9tZ25GSlY4YzZSM2I00gGIAkFVX3lxTE5vV1hIM3lka2EwaGZiWmhLUjZhMTc0ZkFBMFA3X1ZRaFh2ZlRETkgwcS1UdDhLY2hfSjVrbUlzcldldTJHUGtMOS1Hc2pWZzdnTl9TeXJOMjJpd05paF9PXzU1bFI2OVRGU1JFTGJfTHpNaXQyYXJleEM4c3RMVWhtR0pWV01lMmxBLXZ3V19KUmNONnFLNG1XQkU1X0stVTR4THBVYmRyemRjLXhzTFl3dmlHcGZvOVhwZkU0V1BIbzI1RUtNYXlYZHBZbFFnRTNya0dDeVltODFJQVEwTnM5SGRtbUcweVdZUl9qc0JxOVYtdmkyQWg3VXlYXzdHYXphOEtwSEVhUQ?oc=5",
-        "age_h": 52.7
+        "age_h": 71.7
+      }
+    ],
+    "BANKINDIA": [
+      {
+        "title": "BANKINDIA Stock Price and Chart \u2014 NSE:BANKINDIA - TradingView",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xa1FaWWxnYTBjLVVFN1VGWWtDOUxPanozbjVTV19HS2Y3bngwaURjYUl4Z05SRm52UEhIUWhYQlE1alJGMEc5V2xxZmF0X3YyWngxb0VCclBQVVZYZWVv?oc=5",
+        "age_h": 4.4
+      },
+      {
+        "title": "Union Bank of India Share Price - Live NSE: UNIONBANK Stock Price & Chart - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLSlZQaDM1bk11YWhUVFd5eWE1NHNFbkR6MDhtcEttNllVektjQXdxdzREaEpvVVhNWW13bldmZ3BTTUd3RWEyREVmRG5QemdyTHpWQnVfamZKUk4tUlJ3VlFKWG9fZGRyX1E?oc=5",
+        "age_h": 22.3
+      },
+      {
+        "title": "SBIN Share Price Today - State Bank of India on NSE/BSE - scanx.trade",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWHZ5LXcwV0pmVF9BUW1zdktZM3FabWptN3l2d0RpdXhfSm85ZGhJTWY1T0dOSnFCVjFFc05OcDNTOWo2YUpOR2tNZmdJYzRkQmVXaWNtWm53bUdvSTlVWA?oc=5",
+        "age_h": 41.5
       }
     ],
     "BHARATFORG": [
       {
+        "title": "Bharat Forge Share Price - Live NSE: BHARATFORG Stock Price & Chart - Upstox",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrNnZuOUVCemktTFVfdGxELTFJa0FTd3R6OTl1TDBxMXl4cVdSbU8xRnA5aDdINXp0LWJUMHA1NWhWUUNXQVFUeGdmeVJOaVFILVpzYlZjeVRaOUVMZzhISGFlaGhCZw?oc=5",
+        "age_h": 42.8
+      },
+      {
         "title": "Bharat Forge IEPF Share Transfer Notice December 2026 - Kalkine India",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1Ztelc0OTF1RlplYzhjeFFUWkdBLTlEblVJNl9xbnBQUVhFZGw1cTVfMVlZb1FyUGlPSi1maDFRWmRTdTdqV2JVc0h6elBaNllZd1lYd2RuX2xJeE5veExJcFVhQWxYYXA0MFVWUVFPcDlZU1p5TTVHZnNVUG1iZ2ZuMkdVZjBKeFdyYzlKaEN0bEMzRGY4NjRfUFVsSExkQWdQMnpVd3R0Q3daS1J1M0dVQ09SdVNuYlZHTENZdm1GdVU?oc=5",
-        "age_h": 7.8
+        "age_h": 26.9
       }
     ],
     "EICHERMOT": [
       {
-        "title": "Eicher Motors EICHERMOT Physical Securities Transfer Window Notice - Kalkine India",
+        "title": "Eicher Motors Shares and Two-Wheeler Trends - Kalkine India",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT01UTzlOQ2xEeUVCVTU3bm8wbG5wYUlzNWc1ZWNtNG1kbWVUOUlDeGVXZGFaaFpiUjd2M0pfMFhFSHA0aGVBbzh4cVNzTWpXYnVZZThOd0J5aktBcXZncC1qemZCcWh5cTFFYVlLXzg5b0hBS1lyRldLN3F4NThsRkFBT2RiV0dqdjh4THFDUUJvb2pXYkJzZ0R2VUloMmhVUnFJTGhOdU51TXJPSGVZdy13SEpXWW5pSkRuM3N2WFNPM1BGd3Zlc2liRTQ5VWtYd2xaMkVB?oc=5",
-        "age_h": 3.6
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0pPVmRWdHBaTlVpVFdfUWIyZ3kxWEdxRk1kdXlnbnd3cWQ2U2o0d1F1aFFuZ2daMVNlVEVSbS1KUXFFQmRfS3lweDczU2xIM2o3OGF1WUFoQzRHY0dIaU5Fc1BWaDRBOWJuX0Y1bkVPRnJySVZ3VU0xTms1SXFiOFZRQ2kzUWxDdUxNSEhZOWgydnJXNE1kT2Z5d3djVEc3Mmg4?oc=5",
+        "age_h": 25.2
       }
     ],
     "LAURUSLABS": [
@@ -36,86 +62,82 @@
         "title": "Laurus Labs Share Price - Live NSE: LAURUSLABS Stock Price & Chart - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUkgyOV9sYnJhNVFYV2RkNkd2TmRHamNNMmV6NF83ajlvdU5QMmViUjI2d3RIbW5QZ01MQ2JMcF96ZnNNVEJhcms2ZHRFWWFPTDd4MnM3WUVFU29SX0lmMUNBTHZ4b0xLMWc?oc=5",
-        "age_h": 24.2
+        "age_h": 29.0
+      }
+    ],
+    "MAHABANK": [
+      {
+        "title": "Bank of Maharashtra Shares Plunge 12%: \u20b944,408 Crore Agri Loan Book in Focus - NiftyTrader",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVlSOTk2WklxQm50ZG54SEVaeEpVd0lrS2JpOFdSeVFiRFExQ1FHbkI2YnlPYmJBNVlEVnJ6aXVqa0JGQ3JyUTQtamhkbFA2QVpzWVo4aUNSZmFVdjh5RFVNSlh4bVBjTHZGTWhzMmJrMC1Qc0k3a1BOTTNYZlJVd3Y5Nnk?oc=5",
+        "age_h": 23.2
       }
     ],
     "SUNPHARMA": [
       {
-        "title": "SUNPHARMA Share Price Today - Sun Pharmaceutical on NSE/BSE - scanx.trade",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wNFFDNXpSWE1kMGRTbE5aYlVnTDBqMU5jWDRWUXFKMGVrNk13ZnpxbFVDN0ZTWFdmRVE0eENaOXdKbW01UHRQMUdQcURrMUNDUWhvSS1qYVZScVFUZThF?oc=5",
-        "age_h": 77.7
-      },
-      {
-        "title": "Sun Pharmaceutical Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkpsb3Q1MjRmb0o3dnhEYkZ4NjMzYnd6U0pkWUxseDFTdThoV1Vta1daUHNTTlhXNkticUdVaEdDOFEzZm96MkcyNjEtTEJUZ1pQZGM2dVB4Y0kyTnRobGxqUjhua1RNaFMtSnhYSzBhVWl2cERvRlg1ZUFwRkc3Y1hiM3VxMHRqOURyd0tDbV83YVE?oc=5",
-        "age_h": 53.7
-      },
-      {
         "title": "Sun Pharma gets NSE, BSE nod to reclassify Valia family as public shareholders - scanx.trade",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDdKSGk3Umd4NDczVWhOZzRMNkJ0UHA1czhzeWtBZ29TMnlZcnNYNngwd2NLZVlQaHAxVGM1cU1ac190NnhaQ2JfdkV0dUwzbnloeVg3OHFQeXYtVmMzWW4xTk1GZE5YSkFIeXpWQkZYN0MtaDNJQ19rbHBFQ0huX3hKaWpMU3V2Uk9zZGtYckVDQ3Nqd2c0SnNVQ3d3Sm9GM0pJLUhYdk1sSFlVYmZlcmx4Q1BwRmtLRmNmWHpkUlhiaFZuRzFrVlMxd3VPdmc?oc=5",
-        "age_h": 33.4
+        "age_h": 52.5
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
-      "summary": "Nexus Select Trust has agreed to buy Patna\u2019s City Centre mall from Ambuja Neotia Group for Rs 975 crore. The Grade A asset covers 376,000 square feet, including office space and other areas held on lo",
-      "age_h": 0.5
+      "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+      "summary": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconduct",
+      "age_h": 2.1
     },
     {
       "source": "Economic Times",
-      "title": "Dow Jones Live Updates: US stocks rebound as AI trade recovers ahead of economic data",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
-      "summary": "",
+      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+      "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could exp",
+      "age_h": 3.0
+    },
+    {
+      "source": "Economic Times",
+      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "summary": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Bren",
+      "age_h": 3.0
+    },
+    {
+      "source": "Economic Times",
+      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+      "summary": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investo",
+      "age_h": 3.8
+    },
+    {
+      "source": "Livemint",
+      "title": "Stock under  \u20b9200: Orient Electric share price zooms 16% as HDFC Securities tags 'Buy'; target price, rating rationale",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-under-rs-200-orient-electric-share-price-zooms-16-as-hdfc-securities-tags-buy-target-price-rating-rationale-11797496095107.html",
+      "summary": "Stock under  \u20b9200: Orient Electric share price zoomed 16% on Thursday after HDFC Securities maintained \u2018buy\u2019 rating on the stock. The brokerage sees 85 per cent upside in the stock.",
+      "age_h": 0.1
+    },
+    {
+      "source": "Livemint",
+      "title": "Carlsberg India IPO Review: Should you apply or avoid? Price band, bidding open close dates, minimum investment and more",
+      "link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-review-should-you-apply-or-avoid-price-band-bidding-open-close-dates-minimum-investment-and-more-11797492522673.html",
+      "summary": "Carlsberg India\u2019s IPO, priced at  \u20b9404\u2013425 per share, was subscribed about 42% on day one, with stronger retail and non-institutional demand and no QIB participation.&amp;nbsp;",
       "age_h": 0.6
     },
     {
-      "source": "Economic Times",
-      "title": "Indian bonds fall, hit by higher oil prices, US yields",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
-      "summary": "Indian government bond yields edged higher on Wednesday, ending a three-session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036 yield rose two basis points, while the ne",
-      "age_h": 0.8
-    },
-    {
-      "source": "Economic Times",
-      "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here\u2019s why",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms",
-      "summary": "Indian gold ETFs attracted over $1 billion in November inflows, outperforming global peers as lower bullion prices encouraged bargain buying. Gold and silver ETFs together received over Rs 18,000 cror",
-      "age_h": 1.1
+      "source": "Livemint",
+      "title": "Buy, sell or hold: Up 25% in 1 month, NSE share price hits record high today, rallies 58% from 52-week low; check target",
+      "link": "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html",
+      "summary": "NSE shares rose 2.5% to a record  \u20b92,597 on December 17, extending gains to 44% in 2026. Morgan Stanley raised its target to  \u20b92,785, while ICICI Securities initiated coverage with a Buy rating and  \u20b9",
+      "age_h": 0.7
     },
     {
       "source": "Livemint",
-      "title": "Nifty prediction for tomorrow, December 17: Experts turn cautious as index tests 20-DEMA; 25,500 make-or-break level",
-      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-17-experts-turn-cautious-25-500-make-or-break-level-rsi-below-60-11797426441568.html",
-      "summary": "Nifty prediction for tomorrow, December 17: Experts have turned cautious as Nifty closed just above 20-DEMA, placed at 25,605. Experts said that 25,500 would now act as a crucial support. On the other",
-      "age_h": 0.3
-    },
-    {
-      "source": "Livemint",
-      "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
-      "link": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
-      "summary": "Elara Capital maintains a Buy rating on Zen Technologies, projecting 32% upside to  \u20b92,530. It cites expansion into drones, naval systems and battlefield management technology, alongside potential ord",
+      "title": "High dividend IT stock: HDFC Securities sees 17% return, calls it India's highest-quality IT growth engine - Do you own?",
+      "link": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html",
+      "summary": "High dividend IT stock: HDFC Securities calls Coforge India's highest-quality IT growth engine, citing its strong execution, AI adoption and acquisition track record. The brokerage has initiated cover",
       "age_h": 0.9
-    },
-    {
-      "source": "Livemint",
-      "title": "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
-      "link": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html",
-      "summary": "Indian equities fell for a third straight session on concerns about tighter US monetary policy, with the Sensex down 1.09% and Nifty 0.90%. Analysts see Nifty 50 support near 25,500 and resistance aro",
-      "age_h": 1.3
-    },
-    {
-      "source": "Livemint",
-      "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data",
-      "link": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html",
-      "summary": "US stock market futures climbed as Nvidia, Anthropic and major chip stocks rallied in pre-market trade. Investors now await US retail sales and PMI data for fresh cues on consumer demand, economic gro",
-      "age_h": 1.4
     }
   ]
 }

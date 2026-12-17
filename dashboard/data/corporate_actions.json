@@ -1,61 +1,54 @@
 {
-  "timestamp": "2026-12-16T13:40:34+00:00",
+  "timestamp": "2026-12-17T08:44:51+00:00",
   "events": [
     {
       "symbol": "CIPLA",
       "type": "earnings_date",
       "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 36
+      "days_away": 35
     },
     {
       "symbol": "LAURUSLABS",
       "type": "earnings_date",
       "date": "2027-01-22",
       "detail": "Earnings Date",
-      "days_away": 37
+      "days_away": 36
     },
     {
       "symbol": "SUNPHARMA",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 43
-    },
-    {
-      "symbol": "BANKBARODA",
-      "type": "earnings_date",
-      "date": "2027-01-29",
-      "detail": "Earnings Date",
-      "days_away": 44
+      "days_away": 42
     },
     {
       "symbol": "GLENMARK",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 44
+      "days_away": 43
     },
     {
       "symbol": "EICHERMOT",
       "type": "earnings_date",
       "date": "2027-02-10",
       "detail": "Earnings Date",
-      "days_away": 56
+      "days_away": 55
     },
     {
       "symbol": "BHARATFORG",
       "type": "earnings_date",
       "date": "2027-02-11",
       "detail": "Earnings Date",
-      "days_away": 57
+      "days_away": 56
     },
     {
       "symbol": "HAL",
       "type": "earnings_date",
       "date": "2027-02-11",
       "detail": "Earnings Date",
-      "days_away": 57
+      "days_away": 56
     }
   ],
   "by_symbol": {
@@ -81,14 +74,12 @@
         "Ex-Dividend Date": "2026-10-22"
       }
     },
-    "BANKBARODA": {
+    "BANKINDIA": {
       "dividends": [],
       "splits": [],
       "calendar": {
-        "Earnings Date": [
-          "2027-01-29"
-        ],
-        "Ex-Dividend Date": "2026-06-05"
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-05-29"
       }
     },
     "BHARATFORG": {
