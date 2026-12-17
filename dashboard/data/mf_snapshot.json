@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-17T04:01:15+05:30",
+  "timestamp": "2026-12-18T01:05:48+05:30",
   "total_invested": 1250170.67,
-  "total_current": 1452723.33,
-  "total_pnl": 202552.66,
-  "total_pnl_pct": 16.2,
+  "total_current": 1452127.42,
+  "total_pnl": 201956.75,
+  "total_pnl_pct": 16.15,
   "sip_recorded_today": false,
   "funds": [
     {
@@ -35,11 +35,11 @@
       "scheme_code": "120503",
       "units": 315.16,
       "avg_nav": 79.42,
-      "current_nav": 119.9049,
+      "current_nav": 119.116,
       "invested": 25030.01,
-      "current": 37789.23,
-      "pnl": 12759.22,
-      "pnl_pct": 50.98,
+      "current": 37540.6,
+      "pnl": 12510.59,
+      "pnl_pct": 49.98,
       "sip_amount": 0
     },
     {
@@ -47,11 +47,11 @@
       "scheme_code": "122639",
       "units": 536.342,
       "avg_nav": 85.7617,
-      "current_nav": 96.5438,
+      "current_nav": 95.8963,
       "invested": 45997.6,
-      "current": 51780.49,
-      "pnl": 5782.89,
-      "pnl_pct": 12.57,
+      "current": 51433.21,
+      "pnl": 5435.61,
+      "pnl_pct": 11.82,
       "sip_amount": 0
     }
   ]
