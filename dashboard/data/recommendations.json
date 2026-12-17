@@ -1,206 +1,206 @@
 {
-  "timestamp": "2026-12-16T20:38:44",
+  "timestamp": "2026-12-17T17:28:28",
   "portfolio_actions": [],
   "entry_signals": [
     {
       "symbol": "GLENMARK",
       "action": "WATCH",
-      "score": 0.911,
-      "rsi": 70.3,
-      "adx": 58.6,
+      "score": 0.914,
+      "rsi": 72.0,
+      "adx": 59.5,
       "segment": "midcap",
-      "close": 3083.10009765625,
-      "reason": "RSI overbought, strong trend (ADX 59), n/a"
+      "close": 3125.199951171875,
+      "reason": "RSI overbought, strong trend (ADX 60), n/a"
     },
     {
-      "symbol": "ANGELONE",
-      "action": "WATCH",
-      "score": 0.818,
-      "rsi": 71.5,
-      "adx": 50.2,
-      "segment": "smallcap",
-      "close": 402.0,
-      "reason": "RSI overbought, strong trend (ADX 50), n/a"
-    },
-    {
-      "symbol": "BANKINDIA",
+      "symbol": "DIVISLAB",
       "action": "ENTRY SIGNAL",
-      "score": 0.807,
-      "rsi": 64.4,
-      "adx": 50.2,
-      "segment": "midcap",
-      "close": 174.38999938964844,
-      "reason": "RSI neutral, strong trend (ADX 50), n/a"
-    },
-    {
-      "symbol": "EICHERMOT",
-      "action": "WATCH",
-      "score": 0.798,
-      "rsi": 71.5,
-      "adx": 42.3,
-      "segment": "largecap",
-      "close": 8460.0,
-      "reason": "RSI overbought, strong trend (ADX 42), n/a"
-    },
-    {
-      "symbol": "MAHABANK",
-      "action": "ENTRY SIGNAL",
-      "score": 0.795,
-      "rsi": 65.2,
-      "adx": 44.1,
+      "score": 0.855,
+      "rsi": 66.2,
+      "adx": 52.7,
       "segment": "other",
-      "close": 104.26000213623047,
-      "reason": "RSI neutral, strong trend (ADX 44), n/a"
-    },
-    {
-      "symbol": "BHARATFORG",
-      "action": "ENTRY SIGNAL",
-      "score": 0.749,
-      "rsi": 66.3,
-      "adx": 31.1,
-      "segment": "midcap",
-      "close": 1975.0,
-      "reason": "RSI neutral, strong trend (ADX 31), n/a"
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "action": "WATCH",
-      "score": 0.728,
-      "rsi": 74.0,
-      "adx": 30.4,
-      "segment": "midcap",
-      "close": 2826.5,
-      "reason": "RSI overbought, strong trend (ADX 30), n/a"
+      "close": 12602.0,
+      "reason": "RSI neutral, strong trend (ADX 53), n/a"
     },
     {
       "symbol": "SUNPHARMA",
       "action": "WATCH",
-      "score": 0.72,
-      "rsi": 70.8,
-      "adx": 38.0,
+      "score": 0.777,
+      "rsi": 74.1,
+      "adx": 39.9,
       "segment": "largecap",
-      "close": 2042.5999755859375,
-      "reason": "RSI overbought, strong trend (ADX 38), n/a"
+      "close": 2084.300048828125,
+      "reason": "RSI overbought, strong trend (ADX 40), n/a"
     },
     {
-      "symbol": "HAL",
+      "symbol": "DATAPATTNS",
       "action": "WATCH",
-      "score": 0.713,
-      "rsi": 71.6,
-      "adx": 33.9,
+      "score": 0.757,
+      "rsi": 71.3,
+      "adx": 31.2,
       "segment": "other",
-      "close": 5509.5,
-      "reason": "RSI overbought, strong trend (ADX 34), n/a"
+      "close": 5049.0,
+      "reason": "RSI overbought, strong trend (ADX 31), n/a"
     },
     {
-      "symbol": "CIPLA",
-      "action": "WATCH",
-      "score": 0.704,
-      "rsi": 73.3,
-      "adx": 40.6,
-      "segment": "largecap",
-      "close": 1523.0,
-      "reason": "RSI overbought, strong trend (ADX 41), n/a"
-    },
-    {
-      "symbol": "BANKBARODA",
+      "symbol": "ANGELONE",
       "action": "ENTRY SIGNAL",
-      "score": 0.703,
-      "rsi": 68.0,
-      "adx": 42.2,
-      "segment": "other",
-      "close": 296.45001220703125,
-      "reason": "RSI neutral, strong trend (ADX 42), n/a"
-    },
-    {
-      "symbol": "AXISBANK",
-      "action": "WATCH",
-      "score": 0.698,
-      "rsi": 65.8,
-      "adx": 51.9,
-      "segment": "largecap",
-      "close": 1462.300048828125,
-      "reason": "RSI neutral, strong trend (ADX 52), n/a"
+      "score": 0.753,
+      "rsi": 64.9,
+      "adx": 50.0,
+      "segment": "smallcap",
+      "close": 393.5,
+      "reason": "RSI neutral, strong trend (ADX 50), n/a"
     },
     {
       "symbol": "ETERNAL",
       "action": "WATCH",
-      "score": 0.693,
-      "rsi": 72.7,
-      "adx": 40.1,
+      "score": 0.731,
+      "rsi": 71.0,
+      "adx": 41.4,
       "segment": "largecap",
-      "close": 408.6000061035156,
-      "reason": "RSI overbought, strong trend (ADX 40), n/a"
+      "close": 406.95001220703125,
+      "reason": "RSI overbought, strong trend (ADX 41), n/a"
     },
     {
-      "symbol": "SONACOMS",
-      "action": "WATCH",
-      "score": 0.675,
-      "rsi": 71.8,
-      "adx": 28.1,
-      "segment": "smallcap",
-      "close": 999.0,
-      "reason": "RSI overbought, moderate trend (ADX 28), n/a"
-    },
-    {
-      "symbol": "MOTILALOFS",
-      "action": "WATCH",
-      "score": 0.672,
-      "rsi": 72.5,
-      "adx": 47.3,
-      "segment": "midcap",
-      "close": 1304.800048828125,
-      "reason": "RSI overbought, strong trend (ADX 47), n/a"
-    },
-    {
-      "symbol": "UNOMINDA",
-      "action": "WATCH",
-      "score": 0.657,
-      "rsi": 65.2,
-      "adx": 41.5,
-      "segment": "midcap",
-      "close": 1451.5999755859375,
+      "symbol": "CIPLA",
+      "action": "ENTRY SIGNAL",
+      "score": 0.71,
+      "rsi": 67.0,
+      "adx": 41.3,
+      "segment": "largecap",
+      "close": 1508.4000244140625,
       "reason": "RSI neutral, strong trend (ADX 41), n/a"
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "action": "ENTRY SIGNAL",
+      "score": 0.707,
+      "rsi": 58.2,
+      "adx": 29.5,
+      "segment": "midcap",
+      "close": 2662.0,
+      "reason": "RSI neutral, moderate trend (ADX 30), n/a"
+    },
+    {
+      "symbol": "HAL",
+      "action": "WATCH",
+      "score": 0.694,
+      "rsi": 69.1,
+      "adx": 35.3,
+      "segment": "other",
+      "close": 5485.0,
+      "reason": "RSI neutral, strong trend (ADX 35), n/a"
     },
     {
       "symbol": "HDFCBANK",
       "action": "WATCH",
-      "score": 0.644,
-      "rsi": 66.7,
-      "adx": 44.8,
+      "score": 0.683,
+      "rsi": 67.9,
+      "adx": 43.1,
       "segment": "largecap",
-      "close": 874.2000122070312,
-      "reason": "RSI neutral, strong trend (ADX 45), n/a"
+      "close": 879.0,
+      "reason": "RSI neutral, strong trend (ADX 43), n/a"
     },
     {
-      "symbol": "360ONE",
+      "symbol": "ENRIN",
       "action": "WATCH",
-      "score": 0.635,
-      "rsi": 62.9,
-      "adx": 39.1,
+      "score": 0.673,
+      "rsi": 63.6,
+      "adx": 29.9,
+      "segment": "other",
+      "close": 3405.0,
+      "reason": "RSI neutral, moderate trend (ADX 30), n/a"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "action": "WATCH",
+      "score": 0.669,
+      "rsi": 69.5,
+      "adx": 42.6,
+      "segment": "largecap",
+      "close": 8430.0,
+      "reason": "RSI neutral, strong trend (ADX 43), n/a"
+    },
+    {
+      "symbol": "BHARATFORG",
+      "action": "WATCH",
+      "score": 0.646,
+      "rsi": 60.3,
+      "adx": 34.0,
       "segment": "midcap",
-      "close": 1268.0,
+      "close": 1932.199951171875,
+      "reason": "RSI neutral, strong trend (ADX 34), n/a"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "action": "WATCH",
+      "score": 0.641,
+      "rsi": 65.9,
+      "adx": 38.7,
+      "segment": "largecap",
+      "close": 1106.5,
       "reason": "RSI neutral, strong trend (ADX 39), n/a"
     },
     {
-      "symbol": "DELHIVERY",
+      "symbol": "AXISBANK",
       "action": "WATCH",
-      "score": 0.635,
-      "rsi": 71.6,
-      "adx": 34.9,
-      "segment": "smallcap",
-      "close": 477.0,
-      "reason": "RSI overbought, strong trend (ADX 35), n/a"
+      "score": 0.637,
+      "rsi": 59.8,
+      "adx": 51.1,
+      "segment": "largecap",
+      "close": 1440.0,
+      "reason": "RSI neutral, strong trend (ADX 51), n/a"
     },
     {
-      "symbol": "TECHM",
+      "symbol": "LUPIN",
       "action": "WATCH",
-      "score": 0.633,
-      "rsi": 61.4,
-      "adx": 36.6,
+      "score": 0.628,
+      "rsi": 63.0,
+      "adx": 26.8,
+      "segment": "midcap",
+      "close": 2151.0,
+      "reason": "RSI neutral, moderate trend (ADX 27), n/a"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "action": "WATCH",
+      "score": 0.623,
+      "rsi": 60.4,
+      "adx": 38.1,
       "segment": "largecap",
-      "close": 958.3499755859375,
-      "reason": "RSI neutral, strong trend (ADX 37), n/a"
+      "close": 2175.0,
+      "reason": "RSI neutral, strong trend (ADX 38), n/a"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "action": "WATCH",
+      "score": 0.62,
+      "rsi": 59.2,
+      "adx": 58.9,
+      "segment": "largecap",
+      "close": 517.0,
+      "reason": "RSI neutral, strong trend (ADX 59), n/a"
+    },
+    {
+      "symbol": "FORTIS",
+      "action": "WATCH",
+      "score": 0.619,
+      "rsi": 62.9,
+      "adx": 31.5,
+      "segment": "midcap",
+      "close": 888.25,
+      "reason": "RSI neutral, strong trend (ADX 31), n/a"
+    },
+    {
+      "symbol": "ATHERENERG",
+      "action": "WATCH",
+      "score": 0.614,
+      "rsi": 64.2,
+      "adx": 34.1,
+      "segment": "other",
+      "close": 2050.10009765625,
+      "reason": "RSI neutral, strong trend (ADX 34), n/a"
     }
   ]
 }
