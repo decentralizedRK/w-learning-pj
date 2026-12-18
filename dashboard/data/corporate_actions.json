@@ -1,54 +1,61 @@
 {
-  "timestamp": "2026-12-17T08:44:51+00:00",
+  "timestamp": "2026-12-18T08:39:36+00:00",
   "events": [
+    {
+      "symbol": "HDFCBANK",
+      "type": "earnings_date",
+      "date": "2027-01-16",
+      "detail": "Earnings Date",
+      "days_away": 29
+    },
     {
       "symbol": "CIPLA",
       "type": "earnings_date",
       "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 35
+      "days_away": 34
+    },
+    {
+      "symbol": "ETERNAL",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 34
     },
     {
       "symbol": "LAURUSLABS",
       "type": "earnings_date",
       "date": "2027-01-22",
       "detail": "Earnings Date",
-      "days_away": 36
+      "days_away": 35
     },
     {
       "symbol": "SUNPHARMA",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 42
+      "days_away": 41
     },
     {
       "symbol": "GLENMARK",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 43
+      "days_away": 42
     },
     {
-      "symbol": "EICHERMOT",
+      "symbol": "DIVISLAB",
       "type": "earnings_date",
-      "date": "2027-02-10",
+      "date": "2027-02-06",
       "detail": "Earnings Date",
-      "days_away": 55
-    },
-    {
-      "symbol": "BHARATFORG",
-      "type": "earnings_date",
-      "date": "2027-02-11",
-      "detail": "Earnings Date",
-      "days_away": 56
+      "days_away": 50
     },
     {
       "symbol": "HAL",
       "type": "earnings_date",
       "date": "2027-02-11",
       "detail": "Earnings Date",
-      "days_away": 56
+      "days_away": 55
     }
   ],
   "by_symbol": {
@@ -74,29 +81,6 @@
         "Ex-Dividend Date": "2026-10-22"
       }
     },
-    "BANKINDIA": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [],
-        "Ex-Dividend Date": "2026-05-29"
-      }
-    },
-    "BHARATFORG": {
-      "dividends": [
-        {
-          "date": "2026-07-03",
-          "amount": 6.5
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-11"
-        ],
-        "Ex-Dividend Date": "2026-07-03"
-      }
-    },
     "CIPLA": {
       "dividends": [],
       "splits": [],
@@ -107,19 +91,41 @@
         "Ex-Dividend Date": "2026-06-05"
       }
     },
-    "EICHERMOT": {
+    "DATAPATTNS": {
       "dividends": [
         {
-          "date": "2026-07-31",
-          "amount": 82.0
+          "date": "2026-07-24",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "DIVISLAB": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 30.0
         }
       ],
       "splits": [],
       "calendar": {
         "Earnings Date": [
-          "2027-02-10"
+          "2027-02-06"
         ],
-        "Ex-Dividend Date": "2026-07-31"
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "ETERNAL": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ]
       }
     },
     "GLENMARK": {
@@ -152,6 +158,16 @@
         "Ex-Dividend Date": "2026-08-14"
       }
     },
+    "HDFCBANK": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-16"
+        ],
+        "Ex-Dividend Date": "2026-06-19"
+      }
+    },
     "LAURUSLABS": {
       "dividends": [
         {
@@ -165,14 +181,6 @@
           "2027-01-22"
         ],
         "Ex-Dividend Date": "2026-11-06"
-      }
-    },
-    "MAHABANK": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [],
-        "Ex-Dividend Date": "2026-06-05"
       }
     },
     "SUNPHARMA": {

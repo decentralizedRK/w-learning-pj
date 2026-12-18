@@ -1,60 +1,42 @@
 {
-  "timestamp": "2026-12-17T08:44:48+00:00",
+  "timestamp": "2026-12-18T08:39:33+00:00",
   "ticker_news": {
     "ANGELONE": [
       {
         "title": "ANGELONE Share Price Today - Angel One on NSE/BSE - scanx.trade",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Xb2dIYWxpVUlSQ1RhdnpCclF1ZTUyX1htMnVVaWlfaHFmSEVYYmxLc3BBeG9IQ19tQkg2NDU5R3J5Ynp5N01sdW9haHhmNGEyajNIWmh1NVU?oc=5",
-        "age_h": 49.6
+        "age_h": 73.5
       },
       {
         "title": "Angel One shares climb 5% on reports of scrapping of LTCG tax in Budget 2027 | Should you buy, sell or hold? - Livemint",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzRYN2E5ZjBxQi1KNjJ2SndBR0tvTk1nX2h3eU1wb1pxbVR6QkxFdXJrRHdEMnI2X0xYdngwc0oxMTlfM2k5Zl9vNE5wT2ZVdjJhUW1ZN1loMktsdVpEdlZSTFJpWXJRdERRUThBTE0wQ3hhRGhiNVdOQVhxSG1YRUZ0d1B4WjNQbEdUM18xWi14MkN2c0RaSVpLYndfWkxXMFNMQmR1VWI3Z1JTUGdZbTdVUGRuNmpkSFBLV1VLZlM4Nk4wbTE1Ujg1cUV1cUdoM2R5dkdXMG9zX3JYUThkV0hIYXY3dVdzN0h6MzZjME1QNnYwaF9tZ25GSlY4YzZSM2I00gGIAkFVX3lxTE5vV1hIM3lka2EwaGZiWmhLUjZhMTc0ZkFBMFA3X1ZRaFh2ZlRETkgwcS1UdDhLY2hfSjVrbUlzcldldTJHUGtMOS1Hc2pWZzdnTl9TeXJOMjJpd05paF9PXzU1bFI2OVRGU1JFTGJfTHpNaXQyYXJleEM4c3RMVWhtR0pWV01lMmxBLXZ3V19KUmNONnFLNG1XQkU1X0stVTR4THBVYmRyemRjLXhzTFl3dmlHcGZvOVhwZkU0V1BIbzI1RUtNYXlYZHBZbFFnRTNya0dDeVltODFJQVEwTnM5SGRtbUcweVdZUl9qc0JxOVYtdmkyQWg3VXlYXzdHYXphOEtwSEVhUQ?oc=5",
-        "age_h": 71.7
+        "age_h": 95.6
       }
     ],
-    "BANKINDIA": [
+    "DIVISLAB": [
       {
-        "title": "BANKINDIA Stock Price and Chart \u2014 NSE:BANKINDIA - TradingView",
+        "title": "Divi\u2019s Laboratories Shares and Pharma Sector Momentum - Kalkine India",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xa1FaWWxnYTBjLVVFN1VGWWtDOUxPanozbjVTV19HS2Y3bngwaURjYUl4Z05SRm52UEhIUWhYQlE1alJGMEc5V2xxZmF0X3YyWngxb0VCclBQVVZYZWVv?oc=5",
-        "age_h": 4.4
-      },
-      {
-        "title": "Union Bank of India Share Price - Live NSE: UNIONBANK Stock Price & Chart - Upstox",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLSlZQaDM1bk11YWhUVFd5eWE1NHNFbkR6MDhtcEttNllVektjQXdxdzREaEpvVVhNWW13bldmZ3BTTUd3RWEyREVmRG5QemdyTHpWQnVfamZKUk4tUlJ3VlFKWG9fZGRyX1E?oc=5",
-        "age_h": 22.3
-      },
-      {
-        "title": "SBIN Share Price Today - State Bank of India on NSE/BSE - scanx.trade",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWHZ5LXcwV0pmVF9BUW1zdktZM3FabWptN3l2d0RpdXhfSm85ZGhJTWY1T0dOSnFCVjFFc05OcDNTOWo2YUpOR2tNZmdJYzRkQmVXaWNtWm53bUdvSTlVWA?oc=5",
-        "age_h": 41.5
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQU9UcUFqZEpMMUFsWEYyTjJUOUM3and3Yk1mR1QxaTBqTVFQeXBXQVNMTHVIdTdsWnl5UXV0UldZWUd0UGIwRjhBUUFOVEJfbDM3ZzRsRVVFeGc4UWtZeV9xNDI5S0pFN1QwS2R6YjRnLUJyNWNwT254Z0E3Uk52cEgzQTZkRlBKVHFlbk1OUkowRm95LWZBcmpISlhuQWp6cUQyNzdR?oc=5",
+        "age_h": 49.1
       }
     ],
-    "BHARATFORG": [
+    "ETERNAL": [
       {
-        "title": "Bharat Forge Share Price - Live NSE: BHARATFORG Stock Price & Chart - Upstox",
+        "title": "Eternal Limited (ETERNAL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrNnZuOUVCemktTFVfdGxELTFJa0FTd3R6OTl1TDBxMXl4cVdSbU8xRnA5aDdINXp0LWJUMHA1NWhWUUNXQVFUeGdmeVJOaVFILVpzYlZjeVRaOUVMZzhISGFlaGhCZw?oc=5",
-        "age_h": 42.8
-      },
-      {
-        "title": "Bharat Forge IEPF Share Transfer Notice December 2026 - Kalkine India",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1Ztelc0OTF1RlplYzhjeFFUWkdBLTlEblVJNl9xbnBQUVhFZGw1cTVfMVlZb1FyUGlPSi1maDFRWmRTdTdqV2JVc0h6elBaNllZd1lYd2RuX2xJeE5veExJcFVhQWxYYXA0MFVWUVFPcDlZU1p5TTVHZnNVUG1iZ2ZuMkdVZjBKeFdyYzlKaEN0bEMzRGY4NjRfUFVsSExkQWdQMnpVd3R0Q3daS1J1M0dVQ09SdVNuYlZHTENZdm1GdVU?oc=5",
-        "age_h": 26.9
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ENWJRUmdzN0pub2ZyMWVhN05QMUlhUmdsTTd0S3BGdlVlVWktQ1BCendvSlIyN1hlQUdrcTRNcm9NaVpLOG9zWUVGLV90cE9FcVFESmFLdlQzQQ?oc=5",
+        "age_h": 16.5
       }
     ],
-    "EICHERMOT": [
+    "HDFCBANK": [
       {
-        "title": "Eicher Motors Shares and Two-Wheeler Trends - Kalkine India",
+        "title": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near \u20b9874 - TradingView",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0pPVmRWdHBaTlVpVFdfUWIyZ3kxWEdxRk1kdXlnbnd3cWQ2U2o0d1F1aFFuZ2daMVNlVEVSbS1KUXFFQmRfS3lweDczU2xIM2o3OGF1WUFoQzRHY0dIaU5Fc1BWaDRBOWJuX0Y1bkVPRnJySVZ3VU0xTms1SXFiOFZRQ2kzUWxDdUxNSEhZOWgydnJXNE1kT2Z5d3djVEc3Mmg4?oc=5",
-        "age_h": 25.2
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTzJIZjhNbENBOW9xZXJqSklCZGtmeDQzdUEyWHNnTjVQVUZhWTM2M3dKUVo1RkNWR3hWZThReEZTekVRUGExU19vdEZObEt0QjVKdXl1UzFqQUpDODZlYUY1blJ4cEgwLVc5aFB3TlJvalNEYWNtRHJTdk5kbUhDQXBvc1Jpa1BqdlhqMEEtU3NSMUhzdEdobmFVb1phNU54Z0l2M0p1SGc2Y3VwT0ZPOVZ3OEpSc3BvSjVYeVBwcE9Yb1U?oc=5",
+        "age_h": 24.5
       }
     ],
     "LAURUSLABS": [
@@ -62,81 +44,65 @@
         "title": "Laurus Labs Share Price - Live NSE: LAURUSLABS Stock Price & Chart - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUkgyOV9sYnJhNVFYV2RkNkd2TmRHamNNMmV6NF83ajlvdU5QMmViUjI2d3RIbW5QZ01MQ2JMcF96ZnNNVEJhcms2ZHRFWWFPTDd4MnM3WUVFU29SX0lmMUNBTHZ4b0xLMWc?oc=5",
-        "age_h": 29.0
-      }
-    ],
-    "MAHABANK": [
-      {
-        "title": "Bank of Maharashtra Shares Plunge 12%: \u20b944,408 Crore Agri Loan Book in Focus - NiftyTrader",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVlSOTk2WklxQm50ZG54SEVaeEpVd0lrS2JpOFdSeVFiRFExQ1FHbkI2YnlPYmJBNVlEVnJ6aXVqa0JGQ3JyUTQtamhkbFA2QVpzWVo4aUNSZmFVdjh5RFVNSlh4bVBjTHZGTWhzMmJrMC1Qc0k3a1BOTTNYZlJVd3Y5Nnk?oc=5",
-        "age_h": 23.2
-      }
-    ],
-    "SUNPHARMA": [
-      {
-        "title": "Sun Pharma gets NSE, BSE nod to reclassify Valia family as public shareholders - scanx.trade",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDdKSGk3Umd4NDczVWhOZzRMNkJ0UHA1czhzeWtBZ29TMnlZcnNYNngwd2NLZVlQaHAxVGM1cU1ac190NnhaQ2JfdkV0dUwzbnloeVg3OHFQeXYtVmMzWW4xTk1GZE5YSkFIeXpWQkZYN0MtaDNJQ19rbHBFQ0huX3hKaWpMU3V2Uk9zZGtYckVDQ3Nqd2c0SnNVQ3d3Sm9GM0pJLUhYdk1sSFlVYmZlcmx4Q1BwRmtLRmNmWHpkUlhiaFZuRzFrVlMxd3VPdmc?oc=5",
-        "age_h": 52.5
+        "age_h": 55.4
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
-      "summary": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconduct",
-      "age_h": 2.1
+      "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
+      "summary": "",
+      "age_h": 1.7
     },
     {
       "source": "Economic Times",
-      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-      "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could exp",
-      "age_h": 3.0
+      "title": "India bonds sink further on oil spike, supply glut",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+      "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation. Nov",
+      "age_h": 2.5
     },
     {
       "source": "Economic Times",
-      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
-      "summary": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Bren",
-      "age_h": 3.0
+      "title": "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-ipos-11-stocks-deliver-up-to-200-gains-in-2026-do-you-own-any/slideshow/136841388.cms",
+      "summary": "Prime Database reported that 11 companies listed in 2026 have gained more than 100% from their IPO prices. Indo-MIM topped the group, climbing 199.16% to an adjusted market price of Rs 1,450.95 from R",
+      "age_h": 2.7
     },
     {
       "source": "Economic Times",
-      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
-      "summary": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investo",
-      "age_h": 3.8
+      "title": "Sumitomo Chemical India among 4 stocks showing RSI Trending Up",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sumitomo-chemical-india-among-4-stocks-showing-rsi-trending-up/slideshow/136841059.cms",
+      "summary": "\u201cRSI trending up\u201d means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders ",
+      "age_h": 2.8
     },
     {
       "source": "Livemint",
-      "title": "Stock under  \u20b9200: Orient Electric share price zooms 16% as HDFC Securities tags 'Buy'; target price, rating rationale",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-under-rs-200-orient-electric-share-price-zooms-16-as-hdfc-securities-tags-buy-target-price-rating-rationale-11797496095107.html",
-      "summary": "Stock under  \u20b9200: Orient Electric share price zoomed 16% on Thursday after HDFC Securities maintained \u2018buy\u2019 rating on the stock. The brokerage sees 85 per cent upside in the stock.",
-      "age_h": 0.1
+      "title": "BPCL\u2019s portfolio diversification bet on Andhra refinery relies on execution excellence",
+      "link": "https://www.livemint.com/market/mark-to-market/bpcl-share-price-bpcl-andhra-refinery-project-oil-and-gas-stocks-india-11797578935800.html",
+      "summary": "BPCL has approved a  \u20b91.27 trillion integrated refinery and petrochemical complex at Ramayapatnam, but the project's long implementation period and significant capital commitment expose the company to",
+      "age_h": 0.3
     },
     {
       "source": "Livemint",
-      "title": "Carlsberg India IPO Review: Should you apply or avoid? Price band, bidding open close dates, minimum investment and more",
-      "link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-review-should-you-apply-or-avoid-price-band-bidding-open-close-dates-minimum-investment-and-more-11797492522673.html",
-      "summary": "Carlsberg India\u2019s IPO, priced at  \u20b9404\u2013425 per share, was subscribed about 42% on day one, with stronger retail and non-institutional demand and no QIB participation.&amp;nbsp;",
+      "title": "287% return in 3 yrs: Multibagger jewellery stock to invest in subsidiary after  \u20b91000 cr QIP fundraise. Do you own it?",
+      "link": "https://www.livemint.com/market/stock-market-news/287-return-in-3-yrs-multibagger-jewellery-stock-to-invest-in-subsidiary-after-rs-1000-cr-qip-fundraise-do-you-own-it-11797580659310.html",
+      "summary": "PC Jeweller\u2019s board approved an investment of up to  \u20b9750 crore in wholly owned subsidiary Luxury Products Trendsetter to support working capital and expansion.&amp;nbsp;",
       "age_h": 0.6
     },
     {
       "source": "Livemint",
-      "title": "Buy, sell or hold: Up 25% in 1 month, NSE share price hits record high today, rallies 58% from 52-week low; check target",
-      "link": "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html",
-      "summary": "NSE shares rose 2.5% to a record  \u20b92,597 on December 17, extending gains to 44% in 2026. Morgan Stanley raised its target to  \u20b92,785, while ICICI Securities initiated coverage with a Buy rating and  \u20b9",
+      "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
+      "link": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
+      "summary": "PSU bank stocks rallied after reports of a proposed FDI limit hike to 49 per cent. Which lenders stand to benefit the most, and should investors buy, sell or hold?",
       "age_h": 0.7
     },
     {
       "source": "Livemint",
-      "title": "High dividend IT stock: HDFC Securities sees 17% return, calls it India's highest-quality IT growth engine - Do you own?",
-      "link": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html",
-      "summary": "High dividend IT stock: HDFC Securities calls Coforge India's highest-quality IT growth engine, citing its strong execution, AI adoption and acquisition track record. The brokerage has initiated cover",
+      "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
+      "link": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
+      "summary": "Piramal Finance bond issue: Piramal Finance bond issue carries a fixed interest rate of 9.15%, payable annually. Piramal Finance comes with AA+ rating. It will mature in September 2031.&amp;nbsp;",
       "age_h": 0.9
     }
   ]
