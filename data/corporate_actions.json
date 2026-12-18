@@ -1,0 +1,202 @@
+{
+  "timestamp": "2026-12-18T08:39:36+00:00",
+  "events": [
+    {
+      "symbol": "HDFCBANK",
+      "type": "earnings_date",
+      "date": "2027-01-16",
+      "detail": "Earnings Date",
+      "days_away": 29
+    },
+    {
+      "symbol": "CIPLA",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 34
+    },
+    {
+      "symbol": "ETERNAL",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 34
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "type": "earnings_date",
+      "date": "2027-01-22",
+      "detail": "Earnings Date",
+      "days_away": 35
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "type": "earnings_date",
+      "date": "2027-01-28",
+      "detail": "Earnings Date",
+      "days_away": 41
+    },
+    {
+      "symbol": "GLENMARK",
+      "type": "earnings_date",
+      "date": "2027-01-29",
+      "detail": "Earnings Date",
+      "days_away": 42
+    },
+    {
+      "symbol": "DIVISLAB",
+      "type": "earnings_date",
+      "date": "2027-02-06",
+      "detail": "Earnings Date",
+      "days_away": 50
+    },
+    {
+      "symbol": "HAL",
+      "type": "earnings_date",
+      "date": "2027-02-11",
+      "detail": "Earnings Date",
+      "days_away": 55
+    }
+  ],
+  "by_symbol": {
+    "ANGELONE": {
+      "dividends": [
+        {
+          "date": "2026-07-21",
+          "amount": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "amount": 1.4
+        }
+      ],
+      "splits": [
+        {
+          "date": "2026-02-26",
+          "ratio": "10.0"
+        }
+      ],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-10-22"
+      }
+    },
+    "CIPLA": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ],
+        "Ex-Dividend Date": "2026-06-05"
+      }
+    },
+    "DATAPATTNS": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "DIVISLAB": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 30.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-06"
+        ],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "ETERNAL": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ]
+      }
+    },
+    "GLENMARK": {
+      "dividends": [
+        {
+          "date": "2026-08-31",
+          "amount": 2.5
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-29"
+        ],
+        "Ex-Dividend Date": "2026-08-31"
+      }
+    },
+    "HAL": {
+      "dividends": [
+        {
+          "date": "2026-08-14",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-11"
+        ],
+        "Ex-Dividend Date": "2026-08-14"
+      }
+    },
+    "HDFCBANK": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-16"
+        ],
+        "Ex-Dividend Date": "2026-06-19"
+      }
+    },
+    "LAURUSLABS": {
+      "dividends": [
+        {
+          "date": "2026-11-06",
+          "amount": 1.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-22"
+        ],
+        "Ex-Dividend Date": "2026-11-06"
+      }
+    },
+    "SUNPHARMA": {
+      "dividends": [
+        {
+          "date": "2026-07-07",
+          "amount": 5.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-28"
+        ],
+        "Ex-Dividend Date": "2026-07-07"
+      }
+    }
+  }
+}
