@@ -1,47 +1,40 @@
 {
-  "timestamp": "2026-12-22T09:24:29+00:00",
+  "timestamp": "2026-12-23T08:59:27+00:00",
   "events": [
+    {
+      "symbol": "CIPLA",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 29
+    },
     {
       "symbol": "ETERNAL",
       "type": "earnings_date",
       "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 30
+      "days_away": 29
     },
     {
-      "symbol": "MCX",
+      "symbol": "KOTAKBANK",
       "type": "earnings_date",
-      "date": "2027-01-21",
+      "date": "2027-01-23",
       "detail": "Earnings Date",
-      "days_away": 30
+      "days_away": 31
     },
     {
       "symbol": "GLENMARK",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 38
+      "days_away": 37
     },
     {
-      "symbol": "DIVISLAB",
+      "symbol": "AUROPHARMA",
       "type": "earnings_date",
-      "date": "2027-02-06",
+      "date": "2027-02-09",
       "detail": "Earnings Date",
-      "days_away": 46
-    },
-    {
-      "symbol": "HAL",
-      "type": "earnings_date",
-      "date": "2027-02-11",
-      "detail": "Earnings Date",
-      "days_away": 51
-    },
-    {
-      "symbol": "LUPIN",
-      "type": "earnings_date",
-      "date": "2027-02-11",
-      "detail": "Earnings Date",
-      "days_away": 51
+      "days_away": 48
     }
   ],
   "by_symbol": {
@@ -74,6 +67,21 @@
         "Earnings Date": []
       }
     },
+    "AUROPHARMA": {
+      "dividends": [
+        {
+          "date": "2026-11-11",
+          "amount": 7.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-09"
+        ],
+        "Ex-Dividend Date": "2026-11-11"
+      }
+    },
     "BSE": {
       "dividends": [
         {
@@ -87,6 +95,16 @@
         "Ex-Dividend Date": "2026-07-10"
       }
     },
+    "CIPLA": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ],
+        "Ex-Dividend Date": "2026-06-05"
+      }
+    },
     "DATAPATTNS": {
       "dividends": [
         {
@@ -97,21 +115,6 @@
       "splits": [],
       "calendar": {
         "Earnings Date": [],
-        "Ex-Dividend Date": "2026-07-24"
-      }
-    },
-    "DIVISLAB": {
-      "dividends": [
-        {
-          "date": "2026-07-24",
-          "amount": 30.0
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-06"
-        ],
         "Ex-Dividend Date": "2026-07-24"
       }
     },
@@ -139,54 +142,32 @@
         "Ex-Dividend Date": "2026-08-31"
       }
     },
-    "HAL": {
-      "dividends": [
-        {
-          "date": "2026-08-14",
-          "amount": 10.0
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-11"
-        ],
-        "Ex-Dividend Date": "2026-08-14"
-      }
-    },
-    "LUPIN": {
+    "KOTAKBANK": {
       "dividends": [
         {
           "date": "2026-07-17",
-          "amount": 18.0
-        }
-      ],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-02-11"
-        ],
-        "Ex-Dividend Date": "2026-07-17"
-      }
-    },
-    "MCX": {
-      "dividends": [
-        {
-          "date": "2026-08-28",
-          "amount": 8.0
+          "amount": 0.65
         }
       ],
       "splits": [
         {
-          "date": "2026-01-02",
+          "date": "2026-01-14",
           "ratio": "5.0"
         }
       ],
       "calendar": {
         "Earnings Date": [
-          "2027-01-21"
+          "2027-01-23"
         ],
-        "Ex-Dividend Date": "2026-08-28"
+        "Ex-Dividend Date": "2026-07-17"
+      }
+    },
+    "MOTILALOFS": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-01-30"
       }
     }
   }
