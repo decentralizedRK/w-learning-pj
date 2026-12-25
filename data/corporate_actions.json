@@ -1,0 +1,183 @@
+{
+  "timestamp": "2026-12-25T09:22:10+00:00",
+  "events": [
+    {
+      "symbol": "CIPLA",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 27
+    },
+    {
+      "symbol": "ETERNAL",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 27
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "type": "earnings_date",
+      "date": "2027-01-28",
+      "detail": "Earnings Date",
+      "days_away": 34
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "type": "earnings_date",
+      "date": "2027-01-28",
+      "detail": "Earnings Date",
+      "days_away": 34
+    },
+    {
+      "symbol": "BIOCON",
+      "type": "earnings_date",
+      "date": "2027-02-04",
+      "detail": "Earnings Date",
+      "days_away": 41
+    },
+    {
+      "symbol": "DIVISLAB",
+      "type": "earnings_date",
+      "date": "2027-02-06",
+      "detail": "Earnings Date",
+      "days_away": 43
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "type": "earnings_date",
+      "date": "2027-02-09",
+      "detail": "Earnings Date",
+      "days_away": 46
+    }
+  ],
+  "by_symbol": {
+    "ATHERENERG": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": []
+      }
+    },
+    "AUROPHARMA": {
+      "dividends": [
+        {
+          "date": "2026-11-11",
+          "amount": 7.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-09"
+        ],
+        "Ex-Dividend Date": "2026-11-11"
+      }
+    },
+    "BIOCON": {
+      "dividends": [
+        {
+          "date": "2026-07-03",
+          "amount": 0.5
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-04"
+        ],
+        "Ex-Dividend Date": "2026-07-03"
+      }
+    },
+    "BSE": {
+      "dividends": [
+        {
+          "date": "2026-07-10",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-07-10"
+      }
+    },
+    "CIPLA": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ],
+        "Ex-Dividend Date": "2026-06-05"
+      }
+    },
+    "DATAPATTNS": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "DIVISLAB": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 30.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-06"
+        ],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "ETERNAL": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ]
+      }
+    },
+    "MAXHEALTH": {
+      "dividends": [
+        {
+          "date": "2026-07-03",
+          "amount": 2.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-28"
+        ],
+        "Ex-Dividend Date": "2026-07-03"
+      }
+    },
+    "SUNPHARMA": {
+      "dividends": [
+        {
+          "date": "2026-07-07",
+          "amount": 5.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-28"
+        ],
+        "Ex-Dividend Date": "2026-07-07"
+      }
+    }
+  }
+}
