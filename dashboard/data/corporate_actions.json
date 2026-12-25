@@ -1,54 +1,54 @@
 {
-  "timestamp": "2026-12-24T09:10:45+00:00",
+  "timestamp": "2026-12-25T09:22:10+00:00",
   "events": [
     {
       "symbol": "CIPLA",
       "type": "earnings_date",
       "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 28
+      "days_away": 27
     },
     {
       "symbol": "ETERNAL",
       "type": "earnings_date",
       "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 28
+      "days_away": 27
     },
     {
-      "symbol": "MCX",
+      "symbol": "MAXHEALTH",
       "type": "earnings_date",
-      "date": "2027-01-21",
+      "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 28
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "type": "earnings_date",
-      "date": "2027-01-23",
-      "detail": "Earnings Date",
-      "days_away": 30
+      "days_away": 34
     },
     {
       "symbol": "SUNPHARMA",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 35
+      "days_away": 34
+    },
+    {
+      "symbol": "BIOCON",
+      "type": "earnings_date",
+      "date": "2027-02-04",
+      "detail": "Earnings Date",
+      "days_away": 41
     },
     {
       "symbol": "DIVISLAB",
       "type": "earnings_date",
       "date": "2027-02-06",
       "detail": "Earnings Date",
-      "days_away": 44
+      "days_away": 43
     },
     {
       "symbol": "AUROPHARMA",
       "type": "earnings_date",
       "date": "2027-02-09",
       "detail": "Earnings Date",
-      "days_away": 47
+      "days_away": 46
     }
   ],
   "by_symbol": {
@@ -74,6 +74,21 @@
         "Ex-Dividend Date": "2026-11-11"
       }
     },
+    "BIOCON": {
+      "dividends": [
+        {
+          "date": "2026-07-03",
+          "amount": 0.5
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-04"
+        ],
+        "Ex-Dividend Date": "2026-07-03"
+      }
+    },
     "BSE": {
       "dividends": [
         {
@@ -95,6 +110,19 @@
           "2027-01-21"
         ],
         "Ex-Dividend Date": "2026-06-05"
+      }
+    },
+    "DATAPATTNS": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-07-24"
       }
     },
     "DIVISLAB": {
@@ -121,52 +149,19 @@
         ]
       }
     },
-    "KOTAKBANK": {
+    "MAXHEALTH": {
       "dividends": [
         {
-          "date": "2026-07-17",
-          "amount": 0.65
+          "date": "2026-07-03",
+          "amount": 2.0
         }
       ],
-      "splits": [
-        {
-          "date": "2026-01-14",
-          "ratio": "5.0"
-        }
-      ],
-      "calendar": {
-        "Earnings Date": [
-          "2027-01-23"
-        ],
-        "Ex-Dividend Date": "2026-07-17"
-      }
-    },
-    "MCX": {
-      "dividends": [
-        {
-          "date": "2026-08-28",
-          "amount": 8.0
-        }
-      ],
-      "splits": [
-        {
-          "date": "2026-01-02",
-          "ratio": "5.0"
-        }
-      ],
-      "calendar": {
-        "Earnings Date": [
-          "2027-01-21"
-        ],
-        "Ex-Dividend Date": "2026-08-28"
-      }
-    },
-    "MOTILALOFS": {
-      "dividends": [],
       "splits": [],
       "calendar": {
-        "Earnings Date": [],
-        "Ex-Dividend Date": "2026-01-30"
+        "Earnings Date": [
+          "2027-01-28"
+        ],
+        "Ex-Dividend Date": "2026-07-03"
       }
     },
     "SUNPHARMA": {

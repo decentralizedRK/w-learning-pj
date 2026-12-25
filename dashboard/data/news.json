@@ -1,32 +1,40 @@
 {
-  "timestamp": "2026-12-24T09:10:42+00:00",
+  "timestamp": "2026-12-25T09:22:07+00:00",
   "ticker_news": {
     "AUROPHARMA": [
       {
         "title": "AUROPHARMA Share Price Today - Aurobindo Pharma on NSE/BSE - scanx.trade",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiQnJ4d2RVNERQTFY5NU9XS2dVZkkzQnl4SzFoNmQ0d2dXTUJDZHpPU2VNQWNEbHVUeFBQcUJsZktLQWxnQjdvZ1g5MVBCbWp6cnZlb2RtR2JQUkRv?oc=5",
-        "age_h": 6.2
+        "age_h": 16.8
+      }
+    ],
+    "BIOCON": [
+      {
+        "title": "Biocon Limited Market Cap \u2013 NSE:BIOCON - TradingView",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVE1UVUtsUjF0Rlp6Zml5U2pWNzZOUm1HdGF1dWlyd2xrTEhXYzg3SGxNWlltLVl1dWhjYm5UMHZ6N3g5VnIxRjBDNHBNRWw5OGN2UnFtakR1ZUdBMTNmOHdjSjgxZTZ4WTEtVnNYN2t1aURFamRCWg?oc=5",
+        "age_h": 69.1
       }
     ],
     "BSE": [
       {
+        "title": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar - Livemint",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUZxeHI5b19EWFAyNTdFN2dOdDVQR1g3Uk9qbEo2dUd0RnY5QUR2WnJaU2N4T1ladXZTZTQ3VlNaMGxFNzhnSHplMW53Q0NGZ3JhTG9VMmJlTGpSZ1BxTTZkTEJPd2REMTRNMkl2REVkd1dZODdWZ0RfSUFORlYwSW1BV3dlbzBtZThyQU5VZXRoamlPeG1IOFU0a09GN2JVdWVBamhFdEJQR0otOUliMUxHcmlSRlNuZ3VOYmdpRGJFYWJjNGRPMHloTDZCcHNVdndwWkRkNHVTek9EYlljVVI5YkhtTEFoODhBTFpaVlB5NVgzT2E1WUJfTFHSAYICQVVfeXFMT0hGQ1BXcnhuS2lrNXJyN1BwZWFpaGY2cGstSk8wTDUzb3NSd1V0TFlvd2dxSFljSlk0cElvTl9OblZ3UnJIa1piNmo5UkxHMVVKeTNuTWNjbF94MXVQQWZmQnZWcUIwLVRETDN6ZzNzRFJRd0Rvd3ExbFZrMUtIdjNTYzFnRkVNUVdIZ1RXWFZMM1B3U0dma1BJZ1Z2NzVmVk1HMk5ZQkdaWjRTblhsMXBJalZoT1VoTDRyVUtSMGFBNEdOQ2lFQldVNlZRbmNoZnlJblBtNkctTTJXcHVOUWprdXlBRWFEelVGUXZaY0JNaXBNbExzMk8xbmZBVlJyeFVR?oc=5",
+        "age_h": 8.3
+      },
+      {
         "title": "NSE emerges as BSE's most traded stock, accounts for over 11% of total turnover - The Economic Times",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0ZibDRXMjRrUnh2Q29MV2FBN3FpTVhFdHpUQ09MQ1N0TjN2U2VBMl82MHBFT0Z6RWFTbGdzSlJVVHRPdFBfSGZjVXlRSnJLRW9EaTM5ZF91dTVqU2hNUW50OVdjT28tQ0JnNnpWcGVURkJRVFptakd4bFBnQW1fdmV2VlF0VjRzdVlkYkVCbmR5TUx0OUhPRnlWNmt2RE92Wk9TOFJ2QlEtcmdYYWpyQW1ha0VNR2dvc3lFR1RKSGtKUnVBSldjUXVmN0phdFBs0gHWAUFVX3lxTE5FOXA5WDdwMGpxRHl3LTBUemlWQjAwd2NlTDQwVVZPOFlkbGxQQ2RtLU50Mm8yb3VEalJLcGtzNzhlQjhVMllQNnpkZXVlQ2hQYy0yUlh1SjBfUTdSUHdGNjRjM2R6Tk1WTU1PN09LUmRGZFBsLXRMRXFMNjFnSHZnX3VEZ3R1WFdIV3V5T0lGTlZvMlBxaTJMRkkxSXZUZDhfb0drSW04bkZIT2lYcWpZdWhSRjRwZUZJQnhYWnNkeHR0Ti1zRERaQ2VkMUpTZzQzOEF2dnc?oc=5",
-        "age_h": 32.8
+        "age_h": 57.0
       },
       {
-        "title": "Stock market holiday: NSE, BSE to remain closed on December 25 tomorrow for Christmas - Moneycontrol.com",
+        "title": "Stock market holiday: NSE, BSE to remain closed on December 25 for Christmas - Business Today",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdi1QLUxvME8zcXI5ZDZGOTBmUkdpZGdFTjZuRkpmMTdiSlBxdHQ0S21qd1VYVS1YdU83a1ZobFd3SWc2dllsOU9OaGJzR1N4RFZMd3JXYV9OTjMtQ1VPbGVaMmtZN3Y3VHJNZk9RaXNpbS1mZHhHS2tXckxFYzJVaDdJcE9TMG5XVmVvQ0p5eWhkazdFQ0lEb3RLVmFRcE1mQlpFbUVRYlZQZklIb2NBa1dMcF9Vbk5rcVRTRU1vXy1qektzbDUxREwzOHBDTmFEMFkwd1l6T0dObjM0b1l2ejhn0gHnAUFVX3lxTE11UFhyN2VxWm4wbHc4ekZHTVNtY1ZmZE9QM2VqMS1SbnZLY0xhV3lGVTBQYXA0eVZSWE4tYTJKUk9Fem5sLTduWWlldzRUdThWMi1UVnJjU1M3OXdhNzVwMzRqQklVU0RDdk1nMWwxTWtpZDE3R3V0VWp2bEVHQV90OXFkUEhjcTM3dFd2Yng2TkZfMG15OE05UVp4NGpReFRWWVNibVpSZ0FzTk42RmlKdk0xTV9jNnJkelFxVW5Ec2JnY2QzMHhrQVZITzllcmdSUmMzOVdwU2N3cjVsMF93d0RWcmtDOA?oc=5",
-        "age_h": 3.0
-      },
-      {
-        "title": "APPL Containers Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nbnhBQ2ZKSVdoRjhOc2kxbDY0UnJ4NFZfZi1iY0JKaDJsZkFVRUlCMnlDNWhRYmROX3NwTU5XV0RubnhGMFliNXVtZFB6eW96NnRrTG5SZ2JGSDRocnQ0blRtSkVQeEpDZGN5VQ?oc=5",
-        "age_h": 2.9
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ2FfUGx6Uk9ESlBrazBkWG5JQlVlLWtWM2Z0RGpoT0NhanRtMTVLZ2pFTGw2MUxpZTZwMXNmWm01b0U3SDUxaGlfa2hhbWVPS2VMM19jaTBnWTNyX3I3MDdpVmNhbjFlazNqa0NrT2NUUzVOZGU2c2JOcS1zQjUxOUFtRlQtd0M4Q1FrcTdrZnhzSmI5VHFaUkROYk5sZHgzdGZXM2NBY2dtZzhYNk5ycHoxQnROSDRaMmpkdWZoMHFhTUNBQ3BCR0pnXzJFMG9kNXdjMjlSSUh6UdIB3wFBVV95cUxPdW04UTZ1UW5fZmVJZE5JVzNqS0FzZkNRVjZiOW05QkVLWEd2dkR4SU9ZUXZRV3BrWXRaZndCMHVFZE5yeUlMaTFQZnBIVDhSVlUtREdMSEZYYWNpY3lCOG9JY1ZPdmJaamtJbHlCVktmeE1Tb2RmWk9yaDNRVWFxb2RwcXZVM2JvaERqb3k5RnE5dEdDTm03YjFIREN3SlVHaDItMnlWMTltVmxsN1JTdVFwb19NSC1FQVdheVJuM3hUUlVPaXNDNk1sMWxaV3lELTJoTGcyenBvZno3bi1R?oc=5",
+        "age_h": 8.8
       }
     ],
     "CIPLA": [
@@ -34,102 +42,108 @@
         "title": "Cipla Share Price - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56dUNocjZtSkczTXhuQlZ5UXJ4WnJVYVdYbVRrcHlfTjMteHBma2ptYzZVT3Q2X1UyTWpEc250YUhVd0YwT1dMNGZ5NUdUemhDYUtQdFJZU2Z4SE1C?oc=5",
-        "age_h": 16.0
+        "age_h": 22.3
       },
       {
         "title": "Cipla Ltd Market Cap \u2013 NSE:CIPLA - TradingView",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QWlFaYUNpSHV0SldLWjl2c05iMmxzRUNyX01NVUk1a2M4MTBRTnF6MjdwalZZczBiUldyd1BGdTlkX1NYX1VmRjhPaC1HbHlMUEtpQTE2RjJNRmZfcnNMZzdvNGY4VEpjYlV5WnhUdWNCcGhLMUww?oc=5",
-        "age_h": 26.8
+        "age_h": 51.0
       }
     ],
-    "KOTAKBANK": [
+    "DATAPATTNS": [
       {
-        "title": "Kotak Mahindra Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "title": "Data Patterns (India) Limited Market Cap \u2013 NSE:DATAPATTNS - TradingView",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TY2doQkFleTlGSVFsemMzNHh6VV9Ja3NIOXNRVVlzVy00Wk1FRk5EVTR2Q3M4R000SDNLaHJDMHJmY3dsNmlXUFhQMGxFbWhaR1Y1dUVYYXZpaklDRzFNU3JBd08zNl9DSFE4bENDQUVydmZvNXAwU01n?oc=5",
-        "age_h": 73.2
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Lc2ZubGpkUzJqSlV1ZFlsVWZ2ZDZISzh3bFVPODVXQTNNdTBpa2RJWG8yZTBpc0E0RmQwTFE3d0k0NjgwZWVJYU0zNl9OSGZwMWRRbkVHU1hidFlJSkdyX0hyTThfd29QOVFjWk1zSFhCY01rYVpMUzZPc1dnUQ?oc=5",
+        "age_h": 65.1
+      },
+      {
+        "title": "Data Patterns (India) (NSEI:DATAPATTNS) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN3dnZ00wOHY4cG5HWVI2X3JPVFFVSkVwSEtoYS16bFFvcG56eU1LN3NDc093SjV0UTZCNGZxRHdVTU5UTHNkc0Uta25YNm5TaGVaSVZoWXlyWUZoa0NDTzVraDJnMjVqWlBReW9sd0xQcGRUTnFUTzBfZzVRZjJ2YjFMTEhYZHQzWjBRejhUbkZUQmxHb2VmU3l3?oc=5",
+        "age_h": 73.4
       }
     ],
-    "MCX": [
+    "MAXHEALTH": [
       {
-        "title": "Buy BSE, NSE and MCX on dips; hold IndiGo, says Chola Securities - CNBC TV18",
+        "title": "Max Healthcare Share Price - Live NSE: MAXHEALTH Stock Price & Chart - Upstox",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0tuTG5MUm5OSFVSNThmNURob1MtQkFQYzc2dEJQMHVfaFJnWjRxNEFtSG9CZnZfenFRUGhhdC1YejRaTHlnczZNMGF4UGo4U004T09mSWFjTmFIdFM0NmVCY1YySk1fVUhBMUxoVldjYVEwOHlMdVl6bkZ5aEhiNmJ6TVpOa0ZRZFBhbFo2Y1ZpNDlhWFZKTk1nVkFXdXVyOE5CMXpXbGw3Zko4MDNuYmtJdlBacXpQci01UUFYaTNhRW9paGpMdTQzcU45Z9IB0wFBVV95cUxNS1hIbnF5N0s1cmhXUWpSUk5tZGJIaVo3ZFFrcUl6c1RuaEJZb0RwNk4tU1pyQ2RuNmZTc2x2R3oyRjVNWUlVZF9sU016Y2FzUTFLWnVZMnlnX2tpcEI4dVhVcGJFQTY4X3dwZl9rSWd2M3hDMXVmMm5ERjBtZllHY2VPQ3UydGFucFhQVDFkamMzMF9rbWRPZjJsV2ZVRTFsVEJfMDVUeUhaZEY2WDFrWVRrRk5Hb280alo2OVlLdnktcUF5Q2NIYWVoRFlhREdLZUhj?oc=5",
-        "age_h": 75.8
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qeXBHSDBqU0g2OGNBT1gxRkxseGJ3dm5DdFZ0eVZ3bHE1WDZwaDhDVG5BMndNTG9WNkRYUUtBa2s4UlFzMTAtOXNEeE13SkYyWmFybjNvWlJpa1VXQnhXWEtvOFFIVERCX1B4S053?oc=5",
+        "age_h": 25.9
+      },
+      {
+        "title": "Max Healthcare Institute Ltd Market Cap \u2013 NSE:MAXHEALTH - TradingView",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hS2h3YU9sUUlwNlFRUGE2cU51WVo0VjZmX2tWLWViVDAweTBhRjdsbGR2SEIwTVVvSnM1bU1VYnBERDZhQ2MxZ0pQZVNsY3lRY0Z5b1FnaC1BaTZPcmUtc2JaTjd6djdqQzBRWUFPbk1JR1E5TUR3MzRvRDY?oc=5",
+        "age_h": 51.0
       }
     ],
     "SUNPHARMA": [
       {
-        "title": "Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0SFg1cUYzVVBWT19FYVBESDBQTkc1UmdzZkhjeDlFUkRZV0ZRYWpHc2hsQ20xdzhyZjBFY0pxRHZJckN2ckxJMUxfZ1JPdHR4R1l0TFJ6N1I3SHhm?oc=5",
-        "age_h": 52.3
-      },
-      {
         "title": "Sun Pharmaceutical Industries Limited Market Cap \u2013 NSE:SUNPHARMA - TradingView",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jR09Tek40c0ZtVXB4QmxWYldLVmZFcWZvNjJoMjV6LXhGeHMwaHVkUkhnNTUyODR4eURzRXgwb09JLV9XdThhdG9jazlPRVk4MTZEREZSRU1XcDlwZGFvdjVvRGowRmxoT3Iyc2VHSHAwWWhwQVFrRXlSMzk?oc=5",
-        "age_h": 24.9
+        "age_h": 49.1
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
-      "summary": "",
-      "age_h": 2.1
-    },
-    {
-      "source": "Economic Times",
-      "title": "Japan bond yields steady as government plans unchanged debt issuance",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
-      "summary": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Gov",
-      "age_h": 3.6
-    },
-    {
-      "source": "Economic Times",
-      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
-      "summary": "India's rupee rose eight paise to 92.71 against the dollar Thursday as Brent dropped 3.5 per cent after Trump signalled no immediate action against Iran. Cheaper oil eased pressure, but traders said f",
-      "age_h": 3.7
-    },
-    {
-      "source": "Economic Times",
-      "title": "India bonds hemmed in by debt supply, oil-led caution",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
-      "summary": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. ",
-      "age_h": 3.9
-    },
-    {
-      "source": "Livemint",
-      "title": "\u20b98.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history",
-      "link": "https://www.livemint.com/market/stock-market-news/rs-8-5-per-share-dividend-do-you-own-can-fin-homes-shares-check-record-date-to-qualify-for-cash-reward-yield-history-11798100389197.html",
-      "summary": "Can Fin Homes declared an interim dividend of  \u20b98.50 per share for FY27, with December 29, 2026, set as the record date and payment due by January 20, 2027. The housing finance company reported higher",
-      "age_h": 0.1
-    },
-    {
-      "source": "Livemint",
-      "title": "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details",
-      "link": "https://www.livemint.com/market/stock-market-news/ircon-dividend-out-navratna-railway-psu-declares-payout-check-record-date-amount-stock-return-and-other-details-11798101860310.html",
-      "summary": "IRCON International approved an interim dividend of  \u20b92 per share, equal to 100% of its face value, for FY2026-27. December 31 is the record date, and payment is due within 30 days of declaration.",
-      "age_h": 0.2
-    },
-    {
-      "source": "Livemint",
-      "title": "Nifty 50 target 2027: Can index hit 36,500 by year-end? Smallcase managers bet on defence, AI, manufacturing and financi",
-      "link": "https://www.livemint.com/market/stock-market-news/nifty-50-target-2027-can-index-hit-36-500-by-year-end-smallcase-managers-bet-on-defence-ai-manufacturing-and-financi-11798101332999.html",
-      "summary": "Nifty 50 target 2027: Smallcase managers expect corporate earnings growth to drive equity market returns in 2027, with several of them pegging Nifty 50 to hit up to 36,556 in the bull case. Defence, A",
-      "age_h": 0.3
-    },
-    {
-      "source": "Livemint",
-      "title": "OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?",
-      "link": "https://www.livemint.com/market/stock-market-news/oyo-hotels-share-price-zooms-15-up-31-from-ipo-level-should-you-buy-more-or-book-profit-11798100836359.html",
-      "summary": "OYO Hotel share price today zoomed 15% in intraday trade as its parent Oravel Stays initiated the prepayment process for a minimum of  \u20b92,500 crore of its borrowings. From the IPO price of  \u20b913, OYO H",
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+      "summary": "Here are the 10 biggest Nifty gainers of 2026.",
       "age_h": 0.6
+    },
+    {
+      "source": "Economic Times",
+      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+      "summary": "India\u2019s growth story needs a broader push. Ahead of the Union Budget, this article outlines ten ideas to unlock capital, strengthen energy security, improve the investment climate and make trade agree",
+      "age_h": 0.7
+    },
+    {
+      "source": "Economic Times",
+      "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+      "summary": "Investor interest in cybersecurity stocks has picked up amid concerns that increasingly advanced AI models could expose weaknesses in existing security systems.",
+      "age_h": 3.5
+    },
+    {
+      "source": "Economic Times",
+      "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
+      "summary": "The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026.",
+      "age_h": 4.9
+    },
+    {
+      "source": "Livemint",
+      "title": "Groww shares up 22% up in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
+      "link": "https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html",
+      "summary": "Groww parent Billionbrains Garage Ventures has become India\u2019s first investment platform to surpass five crore demat accounts. The milestone comes amid rising digital investing and market-share gains, ",
+      "age_h": 0.5
+    },
+    {
+      "source": "Livemint",
+      "title": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets",
+      "link": "https://www.livemint.com/market/commodities/gold-silver-prices-ai-bubble-burst-where-are-mcx-gold-silver-rates-in-india-headed-in-2027-experts-views-targets-11798180393787.html",
+      "summary": "Gold, silver rates: Experts see short-term gain and long-term pain in gold and silver prices across bourses including India's MCX",
+      "age_h": 0.9
+    },
+    {
+      "source": "Livemint",
+      "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
+      "link": "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html",
+      "summary": "Tata Sons shareholding pattern: 7 tata Group listed companies own a significant stake in Tata Sons which is preparing to launch IPO. The 7 companies are: Tata Steel, Tata Chemicals, TMPV, Tata Power, ",
+      "age_h": 1.5
+    },
+    {
+      "source": "Livemint",
+      "title": "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
+      "link": "https://www.livemint.com/market/stock-market-news/last-dividend-shares-of-2026-rvnl-vs-ircon-which-railway-psu-stock-to-buy-before-record-date-technical-targets-11798184616055.html",
+      "summary": "RVNL and IRCON will be in focus after announcing interim dividends and December 31 record dates. RVNL approved Re 1 per share, while IRCON approved  \u20b92.&amp;nbsp;",
+      "age_h": 1.6
     }
   ]
 }
