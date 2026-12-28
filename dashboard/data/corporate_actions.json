@@ -1,64 +1,71 @@
 {
-  "timestamp": "2026-12-25T09:22:10+00:00",
+  "timestamp": "2026-12-28T10:10:38+00:00",
   "events": [
+    {
+      "symbol": "BOSCHLTD",
+      "type": "split",
+      "date": "2026-12-23",
+      "detail": "Ratio: 5.0",
+      "days_away": -5
+    },
     {
       "symbol": "CIPLA",
       "type": "earnings_date",
       "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 27
-    },
-    {
-      "symbol": "ETERNAL",
-      "type": "earnings_date",
-      "date": "2027-01-21",
-      "detail": "Earnings Date",
-      "days_away": 27
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "type": "earnings_date",
-      "date": "2027-01-28",
-      "detail": "Earnings Date",
-      "days_away": 34
+      "days_away": 24
     },
     {
       "symbol": "SUNPHARMA",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 34
+      "days_away": 31
+    },
+    {
+      "symbol": "GLENMARK",
+      "type": "earnings_date",
+      "date": "2027-01-29",
+      "detail": "Earnings Date",
+      "days_away": 32
     },
     {
       "symbol": "BIOCON",
       "type": "earnings_date",
       "date": "2027-02-04",
       "detail": "Earnings Date",
-      "days_away": 41
+      "days_away": 38
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "type": "earnings_date",
+      "date": "2027-02-05",
+      "detail": "Earnings Date",
+      "days_away": 39
     },
     {
       "symbol": "DIVISLAB",
       "type": "earnings_date",
       "date": "2027-02-06",
       "detail": "Earnings Date",
-      "days_away": 43
+      "days_away": 40
     },
     {
       "symbol": "AUROPHARMA",
       "type": "earnings_date",
       "date": "2027-02-09",
       "detail": "Earnings Date",
+      "days_away": 43
+    },
+    {
+      "symbol": "FORTIS",
+      "type": "earnings_date",
+      "date": "2027-02-12",
+      "detail": "Earnings Date",
       "days_away": 46
     }
   ],
   "by_symbol": {
-    "ATHERENERG": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": []
-      }
-    },
     "AUROPHARMA": {
       "dividends": [
         {
@@ -87,6 +94,26 @@
           "2027-02-04"
         ],
         "Ex-Dividend Date": "2026-07-03"
+      }
+    },
+    "BOSCHLTD": {
+      "dividends": [
+        {
+          "date": "2026-08-04",
+          "amount": 13.5
+        }
+      ],
+      "splits": [
+        {
+          "date": "2026-12-23",
+          "ratio": "5.0"
+        }
+      ],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-05"
+        ],
+        "Ex-Dividend Date": "2026-08-04"
       }
     },
     "BSE": {
@@ -140,28 +167,34 @@
         "Ex-Dividend Date": "2026-07-24"
       }
     },
-    "ETERNAL": {
-      "dividends": [],
-      "splits": [],
-      "calendar": {
-        "Earnings Date": [
-          "2027-01-21"
-        ]
-      }
-    },
-    "MAXHEALTH": {
+    "FORTIS": {
       "dividends": [
         {
-          "date": "2026-07-03",
-          "amount": 2.0
+          "date": "2026-07-24",
+          "amount": 1.0
         }
       ],
       "splits": [],
       "calendar": {
         "Earnings Date": [
-          "2027-01-28"
+          "2027-02-12"
         ],
-        "Ex-Dividend Date": "2026-07-03"
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "GLENMARK": {
+      "dividends": [
+        {
+          "date": "2026-08-31",
+          "amount": 2.5
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-29"
+        ],
+        "Ex-Dividend Date": "2026-08-31"
       }
     },
     "SUNPHARMA": {
