@@ -1,32 +1,38 @@
 {
-  "timestamp": "2026-12-30T09:43:52+00:00",
+  "timestamp": "2026-12-31T09:45:00+00:00",
   "ticker_news": {
     "AUROPHARMA": [
       {
         "title": "AUROPHARMA Share Price Today - Aurobindo Pharma on NSE/BSE - scanx.trade",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiQnJ4d2RVNERQTFY5NU9XS2dVZkkzQnl4SzFoNmQ0d2dXTUJDZHpPU2VNQWNEbHVUeFBQcUJsZktLQWxnQjdvZ1g5MVBCbWp6cnZlb2RtR2JQUkRv?oc=5",
-        "age_h": 26.4
+        "age_h": 50.3
+      },
+      {
+        "title": "Aurobindo Pharma Shares: Valuation, Balance Sheet and Market Value - Kalkine India",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSERiVUxIY3RnREs0U0t5ampwbk01VkhnUE83Z3N1N3RSQV9QcUhzcHdKUWFhVVBWakg0UHFYUHk4UG9DSy1RVEExUmI1TFpxc3lONVdfMVItRng5SllLcHdwYnl1Y1hWR2hzT1ltNGJxc2lGY3hJRHBMM1RXTlRVLWFiN3NOWmhPdmxwWDlvZ2IxbG5oMnNrNXNDNndvV0tpdDB0QWFPS3pDR05fYlQtREJzZ0liVUxENzlMLS1ncWpBR0ZQRlVaZWVVbWFsXzZBNnZrN1BUTDVVaWZvRU5jMU4yTEFyTm4tcHpXaUtMTVFoTE1USUVHVXZPd3lDdUl0TXNqUWlEYw?oc=5",
+        "age_h": 3.8
       }
     ],
     "BSE": [
       {
-        "title": "Supreet Chemicals Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+        "title": "Stock Market Holiday Tomorrow: Are BSE And NSE Closed On January 1, New Year's Day? - NDTV Profit",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sNXRxYnA0WlRHLS1meGkxZVpkR3BzTzhrUkhRVXpTNDltYktzTTI0ZV9JX2h4VE5odjE1UTVDWlRxOV9tcm02TjNSeDdiMGFISlhJelJTd092UjJLTEVNQUdweEE0NlNSSnBPWTJpcw?oc=5",
-        "age_h": 4.2
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDNRLXkwU3A0QlNIdS1FWTFRQnBpaFV2emtzb0E2U0lvOWlRb2xSS0NzXzJrVFd3Um9jRUx5dS1jMkRwSjBOVmF2LUFzWFNSdkJIZklIVHZMaXNqcjFwaUFzSnQxYVRjaEJrS2Q3SVVjdU95d19PUkRSS3F6VDRuZ0xHMkJzb0RPWGFyM3piQlF0MnlCNGxxbEx1V2NLNFBNQW10SlFvQVBCVFgwSWFfMmRFY1lRbXlNYU13YWV1OULSAcgBQVVfeXFMUDQtNi1fNkpoUlZyYU5iQTBkM0ZzLVRWVmdNcHl0S25CM1ZCLXpNU1c3VXpkWEEtTjEzaXprWGt6b3Yya0hQS24ta1BDVVkxLWhRSzg5Z2x1ZHpFWG5XMGJWaVhBM1ZkV1g5TWJ2Mnl0SnBRQmNVVm9HXzVUYlZFZHZJZWV5T3pHRTFQR3hHWE5sXzQ3eWNuN1oxclZKR08zcTVNRURWaGk4TkZ5RWZzaE5mRUtISGttS1otM2RyVDFtYVhBM0xOQmU?oc=5",
+        "age_h": 5.7
       },
       {
-        "title": "BSE Share Price - Live NSE: BSE Stock Price & Chart - Upstox",
+        "title": "Stock market holidays 2027: BSE, NSE to remain closed for 10 days in the new year | Check full official holiday calendar - Livemint",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pTnN6TVlhQ29TZ05VSFcxRWpEeUY5TWpBNUhXTm1OYldOWGZqOUNlOWdpSDhJMFdISmdPQjcyV1FIalhzdHRYSzhMZGpVZDlGb3RjSVJPRDg3Tnhadm5r?oc=5",
-        "age_h": 24.8
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOenNaMjFFem9oa1Vpb3dGMXdTb2JPZEZmOTFHRGV2QWJWYmZNOWpSeV94WVk5WVB4Zk9zVmp1aHZxQy1PS2FpTGl0cUFtcVFvUGtqN3UyXzF4S2VoSFotM1l1Mi1HNVFMVmU2UzBQVDZMMXhnZnhFcG91VnQ5Y1RBeEN0SGhlZ0Rmc0lsT2JyY1h5RWJkQWs2SHROc0NMRkNwNl9TVDJwMTNmSmNOMzdnTmtLWVR0ZTNjOUd6cl9lUjhuZzRCamxiOHlMSWJMaDk5X0NhWURlWWdOR3cyenl2b0hOWlc5MU1zNzVJR291Y3g4dUpGQWVlajFUcVB5X1h0Q1BzTGFjTlRHTmlUdHYtM3pTT3rSAZoCQVVfeXFMT0hMM29SeVJUc05vb1Z6OVVFaUhWNk1Sa3NoTld1MUpMRFRpNFlpQzgxX24zTEI3MDlvTXRjemVtc0Z2VTRwTnc4aDBYUVBETGpiWWltOUptanVvcXhFallEMFFGVXB1R0RvVnVSblExWklTNS1aQUZjcy1KRElVeUVxRmg0QXJoZG9wSzM1TlI4aDh4WUFtT0RSby1WRjN2NkVuVkMxMzBJMG5IZjhhZTBDNXhRLVRrVTFCWGJYOUdsYy1GMFVDTTVyVjFxSW84Q2xONGVVTkxwVG5lSnQ4NVRzclVJMnMxbUZPWmg1STVZWGFxQ0xxbnB6TEVEX1lxNTZjSnpJcHktcV9tQ1pKR3QzRlEyNlFfOElB?oc=5",
+        "age_h": 1.1
       },
       {
-        "title": "Krishna Buildspace to list its shares on BSE, NSE after 6.5x subscription - The Economic Times",
+        "title": "Devoted Construction Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU0ZFbUQtQ0JIOWUxLTJNZmNYZjR5Wkc0LTFrNWoyeDJjMUVpNElMQmFJRUJ6SkpiY3gxbG5Ud290Z3FsendyMEZzWnh3ZVo2WkNEWXJaeDJzOWpFOGNDYkhlN3VGbmkyeXlCaE9MUGxUb0xqaWlhSVNMZW1sVlZRc3hUUnpCQldVbHMzSUEzVnJxSXAzY0p0ODZhaE1uOV82cW41aUdVaXlObllidFBEaTJ1U1lQZmxDUUJYSGFvS3pucGFSZzZLZl81enpoRGRYcUZDSXk5Ymh5WWpGeUpv0gHkAUFVX3lxTE1PR0hXaEYwYzhsa2QwOVMyQ0FIUXN2dk5uN0d0cDEtRUlzQk1YdldzX2lHWlJscDBQbGNYa3hfU0Z6Z2tkU1luU3lWVEhOWTFPNUJBTHBwMnp3c1RkRlE5TlVaalhETDhLclVCTk81bkszNl9wbXhqMHd4a3pVejVXSzZVZ1lmZlQyeXMxSjN4ZHRiRzF1V0JqeWQ5a3dXZWVadHZPb3hncGZwR0F0SXlQZENqRFdCSmZjU1diVTVsaE9YQjZxaDZOcVFfSzVnZGZ1QnNseU9iSU9QRUZDdGlKZWUtVg?oc=5",
-        "age_h": 7.2
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IOV9YQVpiY3cyR0sySFNpQ0RiTGhmSndXUFVWaWdhUTVlQ2hZVURzT3M0YTJEX3R2NmhEeDlZcXZ1LWdkNzFCWE1wdHlmNzVNdDVYZ0VoQmZOczZuUHEyaEZ0WUVpeVBOc1BrcUh0WHZtbzA?oc=5",
+        "age_h": 5.0
       }
     ],
     "CIPLA": [
@@ -34,7 +40,13 @@
         "title": "Cipla Share Price - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56dUNocjZtSkczTXhuQlZ5UXJ4WnJVYVdYbVRrcHlfTjMteHBma2ptYzZVT3Q2X1UyTWpEc250YUhVd0YwT1dMNGZ5NUdUemhDYUtQdFJZU2Z4SE1C?oc=5",
-        "age_h": 17.7
+        "age_h": 25.6
+      },
+      {
+        "title": "Cipla Stock: Price, Balance Sheet and Valuation - Kalkine India",
+        "publisher": "Google News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVjlTczQ0OE4wSDdZSDkyWF9jelMybmFPak5DTGJKWlQ4RG1SVmY5TEgySjl5UTQ0ckVUNTV3aG5TN2ZOTDBPM0FacTBaUVVZWlVvaGl0bVFCNV9vUVBId2lydmU2WjlhdDV5WDRrOWVIZWJTWnoxRlhNbGp4WFFRY3k0NnNrbWRoN2czUDc1eHZ2djlEX1paX3FoZk9UYV9jN1RxMDlCYnpocnlOY2pMcmpjOER0Wm9aZXFldzFxS1c3RHQ3UWdsNEJmMVRpQURZTVVGT3QxcFZZX2JoYXc?oc=5",
+        "age_h": 3.8
       }
     ],
     "DATAPATTNS": [
@@ -42,74 +54,74 @@
         "title": "Data Patterns India Share Price - Live NSE: DATAPATTNS Stock Price & Chart - Upstox",
         "publisher": "Google News",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qNGdLMklPWFRwWEY0bktLRHo3N015b0FRVVhRdXR6MndaMEdydzVBZ01YLU1UY2phcThMSVB1RXNoYTA5VVN1NVRwZDJFTTBFdkp3b2QzbjhsUWVWc0pWRnItTXBPbHk0ME9ZREVlWQ?oc=5",
-        "age_h": 32.6
+        "age_h": 57.3
       }
     ],
     "DIVISLAB": [
       {
-        "title": "Divi's Laboratories Limited Market Cap \u2013 NSE:DIVISLAB - TradingView",
+        "title": "Divis Laboratories Share Price - Live NSE: DIVISLAB Stock Price & Chart - Upstox",
         "publisher": "Google News",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85cnRqaTlxbFZBbF9TZGtoWHZvVXQyOUN2N2QzSWhaZ1A0RktxajMxR05DMkRRWU90U3UyLWdXR1plTlA4MWtmQ0c4SkJnYkc3R2x0N3lrdlJFZ3NRSm9JZVpDcjJ4d1pyOXNpMFFjXzlSdmxoR20tako0UQ?oc=5",
-        "age_h": 96.6
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xZ0Zxem94U0owZ3BVakFqa2pfNl9wTU9iY2JvM19RblREM3hTRFJoUEZjZzU2SnpsenJQLS1rUGlzWnpCUXdfbVhfUGVxVVdPWDJaQjRiSzR2VVQwbnlwMXR0SWozR0Q0ZXMyR0NUQQ?oc=5",
+        "age_h": 28.2
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Economic Times",
-      "title": "Softer oil, US yields buoy India bonds ahead of New Year",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
-      "summary": "Indian government bonds advanced on Wednesday as lower crude prices and falling US Treasury yields lifted year-end sentiment. The benchmark yield dropped 2.5 basis points to 7.2782 per cent in morning",
-      "age_h": 0.7
+      "title": "Meta stock outlook: What should investors watch next?",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+      "summary": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta\u2019s AI strategy, public messaging and te",
+      "age_h": 3.9
     },
     {
       "source": "Economic Times",
-      "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
-      "summary": "The rupee slipped two paise to 93.65 against the US dollar in Wednesday\u2019s morning trade. Rising tensions in the Middle East and Cuba weighed on sentiment, though equity gains and foreign inflows cushi",
-      "age_h": 0.8
+      "title": "India bonds buckle on last day of worst year in four",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+      "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning.",
+      "age_h": 4.0
     },
     {
       "source": "Economic Times",
-      "title": "China issues $6 billion in special bonds for goods trade-in funds",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
-      "summary": "China has issued 40 billion yuan in bonds for 2027 to support consumer-goods replacement, equipment upgrades and public projects. The plan includes initial funding for the trade-in programme and upgra",
-      "age_h": 0.8
+      "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+      "summary": "A sustained recovery will require stronger volume growth, margin improvement and consistent earnings growth.",
+      "age_h": 4.0
     },
     {
       "source": "Economic Times",
-      "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
-      "summary": "South Korea\u2019s Fair Trade Commission blocked Naver Financial\u2019s planned acquisition of Dunamu, operator of Upbit, citing competition risks. Announced in late 2025 at 15.1 trillion won ($11.34 billion), ",
+      "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms",
+      "summary": "Auto OEMs are expected to report December wholesale numbers later this week, with Jefferies expecting Bajaj Auto, Hyundai Motor, TVS Motor, Hero MotoCorp, M&amp;M and Tata Motors PV to report 8-13% gr",
+      "age_h": 4.4
+    },
+    {
+      "source": "Livemint",
+      "title": "Sagar Defence shares fall over 10% from listing price | Should you stay invested or sell? Expert views",
+      "link": "https://www.livemint.com/market/stock-market-news/sagar-defence-shares-fall-over-10-from-listing-price-should-you-stay-invested-or-sell-expert-views-11798708251159.html",
+      "summary": "Sagar Defence Engineering shares continued to face selling pressure on Thursday, December 31, falling further after making a weak debut on the stock exchanges a day earlier.",
+      "age_h": 0.1
+    },
+    {
+      "source": "Livemint",
+      "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
+      "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
+      "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi",
+      "age_h": 0.2
+    },
+    {
+      "source": "Livemint",
+      "title": "US markets today: Palantir shares m-cap top $500 bn as stock doubles from June lows: Can it join $1 trn club in 2027?",
+      "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-palantir-shares-m-cap-top-500-bn-as-stock-doubles-from-june-lows-can-it-join-1-trn-club-in-2027-11798704391666.html",
+      "summary": "Palantir briefly topped a $500 billion market value as shares hit a record, fueled by AI demand and strong contract wins. Revenue surged 96% in the third quarter, but analysts warn that its high valua",
       "age_h": 0.9
     },
     {
       "source": "Livemint",
-      "title": "44% down in a year! Small-cap IT stock skyrockets 17% amid huge trading volume | Do you own? Check stock returns",
-      "link": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-genesys-international-skyrockets-17-amid-huge-trading-volume-do-you-own-check-stock-returns-11798620982740.html",
-      "summary": "Small-cap IT stock skyrocketed 17% in Wednesday's trading session amid rally in the Indian stock market.",
-      "age_h": 0.2
-    },
-    {
-      "source": "Livemint",
-      "title": "Brent softens, but OMCs are not out of the woods",
-      "link": "https://www.livemint.com/market/mark-to-market/crude-oil-price-outlook-india-omc-earnings-11798617061444.html",
-      "summary": "Lower crude prices could aid an earnings recovery in FY28, but geopolitical risks, supply disruptions and weaker realizations cloud the outlook for India\u2019s oil companies.",
-      "age_h": 0.2
-    },
-    {
-      "source": "Livemint",
-      "title": "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what\u2019s next for investors? Decoded",
-      "link": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-how-fundraise-plan-and-smfg-stake-hike-are-impacting-the-stock-and-what-s-next-for-investors-decoded-11798622475657.html",
-      "summary": "Yes Bank shares fell about 2% on Wednesday ahead of a board meeting to consider raising capital through equity shares or other eligible securities.&amp;nbsp;",
-      "age_h": 0.3
-    },
-    {
-      "source": "Livemint",
-      "title": "Gujarat Fluorochemicals shares jump 7%, eye biggest single-day gain in 8 months: What triggered the surge?",
-      "link": "https://www.livemint.com/market/stock-market-news/gujarat-fluorochemicals-shares-jump-7-eye-biggest-single-day-gain-in-8-months-what-triggered-the-surge-11798620312399.html",
-      "summary": "Gujarat Fluorochemicals shares rose 54% in 2026, reaching a record high, and surged 7% in Wednesday trading amid unusually high volumes.&amp;nbsp;",
-      "age_h": 0.4
+      "title": "Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns",
+      "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html",
+      "summary": "Vedanta Aluminium plans to buy back up to 8 crore shares at  \u20b9425 each, for a total of  \u20b93,400 crore. The offer opens on January 1, 2027, and closes on January 7. The buyback price is nearly 21% above",
+      "age_h": 1.0
     }
   ]
 }
