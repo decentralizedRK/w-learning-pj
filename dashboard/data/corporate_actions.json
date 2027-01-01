@@ -1,61 +1,61 @@
 {
-  "timestamp": "2026-12-31T09:45:05+00:00",
+  "timestamp": "2027-01-01T10:03:25+00:00",
   "events": [
     {
       "symbol": "CIPLA",
       "type": "earnings_date",
       "date": "2027-01-21",
       "detail": "Earnings Date",
-      "days_away": 21
+      "days_away": 20
     },
     {
       "symbol": "SUNPHARMA",
       "type": "earnings_date",
       "date": "2027-01-28",
       "detail": "Earnings Date",
-      "days_away": 28
+      "days_away": 27
     },
     {
       "symbol": "GLENMARK",
       "type": "earnings_date",
       "date": "2027-01-29",
       "detail": "Earnings Date",
-      "days_away": 29
+      "days_away": 28
     },
     {
       "symbol": "BIOCON",
       "type": "earnings_date",
       "date": "2027-02-04",
       "detail": "Earnings Date",
-      "days_away": 35
+      "days_away": 34
     },
     {
       "symbol": "BOSCHLTD",
       "type": "earnings_date",
       "date": "2027-02-05",
       "detail": "Earnings Date",
-      "days_away": 36
+      "days_away": 35
     },
     {
       "symbol": "DIVISLAB",
       "type": "earnings_date",
       "date": "2027-02-06",
       "detail": "Earnings Date",
-      "days_away": 37
+      "days_away": 36
     },
     {
       "symbol": "AUROPHARMA",
       "type": "earnings_date",
       "date": "2027-02-09",
       "detail": "Earnings Date",
-      "days_away": 40
+      "days_away": 39
     },
     {
       "symbol": "FORTIS",
       "type": "earnings_date",
       "date": "2027-02-12",
       "detail": "Earnings Date",
-      "days_away": 43
+      "days_away": 42
     }
   ],
   "by_symbol": {
