@@ -1,0 +1,58 @@
+{
+  "timestamp": "2027-01-01T02:44:55+05:30",
+  "total_invested": 1305170.67,
+  "total_current": 1512461.22,
+  "total_pnl": 207290.55,
+  "total_pnl_pct": 15.88,
+  "sip_recorded_today": true,
+  "funds": [
+    {
+      "name": "Quant Healthcare Fund - Direct Plan - Growth",
+      "scheme_code": "151853",
+      "units": 46347.449,
+      "avg_nav": 15.9594,
+      "current_nav": 20.1914,
+      "invested": 739676.74,
+      "current": 935819.88,
+      "pnl": 196143.15,
+      "pnl_pct": 26.52,
+      "sip_amount": 27500
+    },
+    {
+      "name": "DSP Nifty Smallcap250 Quality 50 Index Fund - Direct - Growth",
+      "scheme_code": "152243",
+      "units": 44733.364,
+      "avg_nav": 11.0536,
+      "current_nav": 10.9121,
+      "invested": 494466.32,
+      "current": 488134.94,
+      "pnl": -6331.38,
+      "pnl_pct": -1.28,
+      "sip_amount": 27500
+    },
+    {
+      "name": "Axis ELSS Tax Saver Fund - Direct Plan - Growth",
+      "scheme_code": "120503",
+      "units": 315.16,
+      "avg_nav": 79.42,
+      "current_nav": 118.0638,
+      "invested": 25030.01,
+      "current": 37208.99,
+      "pnl": 12178.98,
+      "pnl_pct": 48.66,
+      "sip_amount": 0
+    },
+    {
+      "name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+      "scheme_code": "122639",
+      "units": 536.342,
+      "avg_nav": 85.7617,
+      "current_nav": 95.6431,
+      "invested": 45997.6,
+      "current": 51297.41,
+      "pnl": 5299.81,
+      "pnl_pct": 11.52,
+      "sip_amount": 0
+    }
+  ]
+}

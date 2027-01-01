@@ -1,0 +1,204 @@
+{
+  "timestamp": "2027-01-01T10:03:25+00:00",
+  "events": [
+    {
+      "symbol": "CIPLA",
+      "type": "earnings_date",
+      "date": "2027-01-21",
+      "detail": "Earnings Date",
+      "days_away": 20
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "type": "earnings_date",
+      "date": "2027-01-28",
+      "detail": "Earnings Date",
+      "days_away": 27
+    },
+    {
+      "symbol": "GLENMARK",
+      "type": "earnings_date",
+      "date": "2027-01-29",
+      "detail": "Earnings Date",
+      "days_away": 28
+    },
+    {
+      "symbol": "BIOCON",
+      "type": "earnings_date",
+      "date": "2027-02-04",
+      "detail": "Earnings Date",
+      "days_away": 34
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "type": "earnings_date",
+      "date": "2027-02-05",
+      "detail": "Earnings Date",
+      "days_away": 35
+    },
+    {
+      "symbol": "DIVISLAB",
+      "type": "earnings_date",
+      "date": "2027-02-06",
+      "detail": "Earnings Date",
+      "days_away": 36
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "type": "earnings_date",
+      "date": "2027-02-09",
+      "detail": "Earnings Date",
+      "days_away": 39
+    },
+    {
+      "symbol": "FORTIS",
+      "type": "earnings_date",
+      "date": "2027-02-12",
+      "detail": "Earnings Date",
+      "days_away": 42
+    }
+  ],
+  "by_symbol": {
+    "AUROPHARMA": {
+      "dividends": [
+        {
+          "date": "2026-11-11",
+          "amount": 7.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-09"
+        ],
+        "Ex-Dividend Date": "2026-11-11"
+      }
+    },
+    "BIOCON": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-04"
+        ],
+        "Ex-Dividend Date": "2026-07-03"
+      }
+    },
+    "BOSCHLTD": {
+      "dividends": [
+        {
+          "date": "2026-08-04",
+          "amount": 13.5
+        }
+      ],
+      "splits": [
+        {
+          "date": "2026-12-23",
+          "ratio": "5.0"
+        }
+      ],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-05"
+        ],
+        "Ex-Dividend Date": "2026-08-04"
+      }
+    },
+    "BSE": {
+      "dividends": [
+        {
+          "date": "2026-07-10",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-07-10"
+      }
+    },
+    "CIPLA": {
+      "dividends": [],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-21"
+        ],
+        "Ex-Dividend Date": "2026-06-05"
+      }
+    },
+    "DATAPATTNS": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 10.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "DIVISLAB": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 30.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-06"
+        ],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "FORTIS": {
+      "dividends": [
+        {
+          "date": "2026-07-24",
+          "amount": 1.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-02-12"
+        ],
+        "Ex-Dividend Date": "2026-07-24"
+      }
+    },
+    "GLENMARK": {
+      "dividends": [
+        {
+          "date": "2026-08-31",
+          "amount": 2.5
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-29"
+        ],
+        "Ex-Dividend Date": "2026-08-31"
+      }
+    },
+    "SUNPHARMA": {
+      "dividends": [
+        {
+          "date": "2026-07-07",
+          "amount": 5.0
+        }
+      ],
+      "splits": [],
+      "calendar": {
+        "Earnings Date": [
+          "2027-01-28"
+        ],
+        "Ex-Dividend Date": "2026-07-07"
+      }
+    }
+  }
+}
